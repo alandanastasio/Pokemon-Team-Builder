@@ -357,12 +357,12 @@ export function analyzeTeam(
     };
   });
 
-  // Meta uncovered threats (Top 30)
+  // Meta uncovered threats (Top 100)
   const metaUncovered: UncoveredThreat[] = [];
   if (formatData && members.length > 0) {
-    const top30 = formatData.rankings.slice(0, 30);
-    for (const r of top30) {
-      if (metaUncovered.length >= 8) break;
+    const top100 = formatData.rankings.slice(0, 100);
+    for (const r of top100) {
+      if (metaUncovered.length >= 12) break;
       const usage = formatData.pokemon[r.id];
       const baseDex = reference.pokedex[r.id];
       if (!baseDex) continue;
@@ -383,7 +383,7 @@ export function analyzeTeam(
       }
 
       for (const f of forms) {
-        if (metaUncovered.length >= 8) break;
+        if (metaUncovered.length >= 12) break;
         const abilityId = f.isMega && f.dex.abilities['0']
           ? toId(f.dex.abilities['0'])
           : usage?.abilities[0]?.id ?? null;

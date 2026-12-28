@@ -430,7 +430,7 @@ export function TeamAnalysisPanel({
         {analysis.metaUncovered.length > 0 ? (
           <div className="mt-4 border-t border-white/[0.07] pt-3.5">
             <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-amber-300">
-              Sin golpe súper eficaz en Top 30
+              Sin golpe súper eficaz en Top 100
             </h3>
             <div className="flex flex-wrap gap-2">
               {analysis.metaUncovered.map((t) => (

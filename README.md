@@ -12,7 +12,7 @@ Aplicación web oscura y moderna para armar equipos competitivos de **Pokémon C
   * **Def / SpD:** supervivencia a 1 y 2+ golpes frente a las mayores amenazas físicas/especiales del meta.
   * **Vel:** *speed tiers* con soporte para **Tailwind** y **Choice Scarf**, cortes exactos y ahorro de SP.
   * **Naturalezas más usadas:** en modo meta por defecto se evalúan todas las variantes populares de los rivales (umbral `≥ 15%`, agrupadas por `+` / `0` / `−`) junto a una barra comparativa clickeable con las naturalezas más usadas de tu propio Pokémon.
-* **Análisis de equipo:** matriz defensiva de 18 tipos (contemplando habilidades y formas Mega), cobertura ofensiva, puntos ciegos del Top 30, alertas (*Item Clause*, Megas, roles e incompletos) y orden interno de velocidad.
+* **Análisis de equipo:** matriz defensiva de 18 tipos (contemplando habilidades y formas Mega), cobertura ofensiva, puntos ciegos del Top 100, alertas (*Item Clause*, Megas, roles e incompletos) y orden interno de velocidad.
 * **Sugerencia de compañeros:** recomendaciones en pestaña dedicada y dentro del selector de Pokémon con modos **Equilibrado**, **Meta** y **Sinergia**.
 * **Importar / Exportar:** soporte para texto de **Champions (`SPs:`)**, **Pokémon Showdown / Pokepaste (`EVs:`)** con conversión sin pérdida entre SP (`0–32`) y EV (`0–252`), y respaldo **JSON** (equipo individual o biblioteca completa).
 * **Actualización por rotación de regulación:** botón **Actualizar** integrado en la app (`POST /api/refresh-data`), detección de Pokémon agregados/salidos y aviso de **no legal** en equipos que incluyan especies fuera del formato actual.
