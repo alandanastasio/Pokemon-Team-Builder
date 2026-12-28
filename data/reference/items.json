@@ -1,0 +1,3945 @@
+{
+  "abilityshield": {
+    "id": "abilityshield",
+    "name": "Ability Shield",
+    "shortDesc": "Holder's Ability cannot be changed, suppressed, or ignored by any effect.",
+    "desc": "Holder's Ability cannot be changed, suppressed, or ignored by any effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 10
+    }
+  },
+  "abomasite": {
+    "id": "abomasite",
+    "name": "Abomasite",
+    "shortDesc": "If held by an Abomasnow, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Abomasnow, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "abomasnow": "abomasnowmega"
+    }
+  },
+  "absolite": {
+    "id": "absolite",
+    "name": "Absolite",
+    "shortDesc": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol in battle.",
+    "desc": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "absol": "absolmega"
+    }
+  },
+  "absolitez": {
+    "id": "absolitez",
+    "name": "Absolite Z",
+    "shortDesc": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle.",
+    "desc": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 3
+    },
+    "megaEvolutions": {
+      "absol": "absolmegaz"
+    }
+  },
+  "absorbbulb": {
+    "id": "absorbbulb",
+    "name": "Absorb Bulb",
+    "shortDesc": "Raises holder's Sp. Atk by 1 stage if hit by a Water-type attack. Single use.",
+    "desc": "Raises holder's Sp. Atk by 1 stage if hit by a Water-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 2
+    }
+  },
+  "adamantcrystal": {
+    "id": "adamantcrystal",
+    "name": "Adamant Crystal",
+    "shortDesc": "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 5
+    }
+  },
+  "adamantorb": {
+    "id": "adamantorb",
+    "name": "Adamant Orb",
+    "shortDesc": "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Dialga, its Steel- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 4
+    }
+  },
+  "adrenalineorb": {
+    "id": "adrenalineorb",
+    "name": "Adrenaline Orb",
+    "shortDesc": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.",
+    "desc": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 4
+    }
+  },
+  "aerodactylite": {
+    "id": "aerodactylite",
+    "name": "Aerodactylite",
+    "shortDesc": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "aerodactyl": "aerodactylmega"
+    }
+  },
+  "aggronite": {
+    "id": "aggronite",
+    "name": "Aggronite",
+    "shortDesc": "If held by an Aggron, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Aggron, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "aggron": "aggronmega"
+    }
+  },
+  "aguavberry": {
+    "id": "aguavberry",
+    "name": "Aguav Berry",
+    "shortDesc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpD Nature. Single use.",
+    "desc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpD Nature. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 5
+    }
+  },
+  "airballoon": {
+    "id": "airballoon",
+    "name": "Air Balloon",
+    "shortDesc": "Holder is immune to Ground-type attacks. Pops when holder is hit.",
+    "desc": "Holder is immune to Ground-type attacks. Pops when holder is hit.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 6
+    }
+  },
+  "alakazite": {
+    "id": "alakazite",
+    "name": "Alakazite",
+    "shortDesc": "If held by an Alakazam, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Alakazam, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 3
+    },
+    "megaEvolutions": {
+      "alakazam": "alakazammega"
+    }
+  },
+  "altarianite": {
+    "id": "altarianite",
+    "name": "Altarianite",
+    "shortDesc": "If held by an Altaria, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Altaria, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 7
+    },
+    "megaEvolutions": {
+      "altaria": "altariamega"
+    }
+  },
+  "ampharosite": {
+    "id": "ampharosite",
+    "name": "Ampharosite",
+    "shortDesc": "If held by an Ampharos, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Ampharos, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "ampharos": "ampharosmega"
+    }
+  },
+  "apicotberry": {
+    "id": "apicotberry",
+    "name": "Apicot Berry",
+    "shortDesc": "Raises holder's Sp. Def by 1 stage when at 1/4 max HP or less. Single use.",
+    "desc": "Raises holder's Sp. Def by 1 stage when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 10
+    }
+  },
+  "aspearberry": {
+    "id": "aspearberry",
+    "name": "Aspear Berry",
+    "shortDesc": "Holder is cured if it is frozen. Single use.",
+    "desc": "Holder is cured if it is frozen. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 13
+    }
+  },
+  "assaultvest": {
+    "id": "assaultvest",
+    "name": "Assault Vest",
+    "shortDesc": "Holder's Sp. Def is 1.5×, but it can only select damaging moves.",
+    "desc": "Holder's Sp. Def is 1.5×, but it can only select damaging moves.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 36,
+      "col": 5
+    }
+  },
+  "audinite": {
+    "id": "audinite",
+    "name": "Audinite",
+    "shortDesc": "If held by an Audino, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Audino, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 9
+    },
+    "megaEvolutions": {
+      "audino": "audinomega"
+    }
+  },
+  "auspiciousarmor": {
+    "id": "auspiciousarmor",
+    "name": "Auspicious Armor",
+    "shortDesc": "Evolves Charcadet into Armarouge when used.",
+    "desc": "Evolves Charcadet into Armarouge when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 1
+    }
+  },
+  "babiriberry": {
+    "id": "babiriberry",
+    "name": "Babiri Berry",
+    "shortDesc": "Halves damage taken from a supereffective Steel-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Steel-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 1,
+      "col": 1
+    }
+  },
+  "banettite": {
+    "id": "banettite",
+    "name": "Banettite",
+    "shortDesc": "If held by a Banette, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Banette, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "banette": "banettemega"
+    }
+  },
+  "barbaracite": {
+    "id": "barbaracite",
+    "name": "Barbaracite",
+    "shortDesc": "If held by a Barbaracle, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Barbaracle, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "barbaracle": "barbaraclemega"
+    }
+  },
+  "baxcalibrite": {
+    "id": "baxcalibrite",
+    "name": "Baxcalibrite",
+    "shortDesc": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 32,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "baxcalibur": "baxcaliburmega"
+    }
+  },
+  "beastball": {
+    "id": "beastball",
+    "name": "Beast Ball",
+    "shortDesc": "A special Poke Ball designed to catch Ultra Beasts.",
+    "desc": "A special Poke Ball designed to catch Ultra Beasts.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 5
+    }
+  },
+  "beedrillite": {
+    "id": "beedrillite",
+    "name": "Beedrillite",
+    "shortDesc": "If held by a Beedrill, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Beedrill, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "beedrill": "beedrillmega"
+    }
+  },
+  "berrysweet": {
+    "id": "berrysweet",
+    "name": "Berry Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 2
+    }
+  },
+  "bignugget": {
+    "id": "bignugget",
+    "name": "Big Nugget",
+    "shortDesc": "A big nugget of pure gold that gives off a lustrous gleam.",
+    "desc": "A big nugget of pure gold that gives off a lustrous gleam.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 1,
+      "col": 11
+    }
+  },
+  "bigroot": {
+    "id": "bigroot",
+    "name": "Big Root",
+    "shortDesc": "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap.",
+    "desc": "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 1,
+      "col": 13
+    }
+  },
+  "bindingband": {
+    "id": "bindingband",
+    "name": "Binding Band",
+    "shortDesc": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8.",
+    "desc": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 1,
+      "col": 15
+    }
+  },
+  "blackbelt": {
+    "id": "blackbelt",
+    "name": "Black Belt",
+    "shortDesc": "Holder's Fighting-type attacks have 1.2× power.",
+    "desc": "Holder's Fighting-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 2,
+      "col": 0
+    }
+  },
+  "blackglasses": {
+    "id": "blackglasses",
+    "name": "Black Glasses",
+    "shortDesc": "Holder's Dark-type attacks have 1.2× power.",
+    "desc": "Holder's Dark-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 2,
+      "col": 3
+    }
+  },
+  "blacksludge": {
+    "id": "blacksludge",
+    "name": "Black Sludge",
+    "shortDesc": "Each turn, if holder is a Poison type, restores 1/16 max HP; loses 1/8 if not.",
+    "desc": "Each turn, if holder is a Poison type, restores 1/16 max HP; loses 1/8 if not.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 2,
+      "col": 2
+    }
+  },
+  "blastoisinite": {
+    "id": "blastoisinite",
+    "name": "Blastoisinite",
+    "shortDesc": "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 7
+    },
+    "megaEvolutions": {
+      "blastoise": "blastoisemega"
+    }
+  },
+  "blazikenite": {
+    "id": "blazikenite",
+    "name": "Blazikenite",
+    "shortDesc": "If held by a Blaziken, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Blaziken, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 8
+    },
+    "megaEvolutions": {
+      "blaziken": "blazikenmega"
+    }
+  },
+  "blunderpolicy": {
+    "id": "blunderpolicy",
+    "name": "Blunder Policy",
+    "shortDesc": "If the holder misses due to accuracy, its Speed is raised by 2 stages. Single use.",
+    "desc": "If the holder misses due to accuracy, its Speed is raised by 2 stages. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 12
+    }
+  },
+  "boosterenergy": {
+    "id": "boosterenergy",
+    "name": "Booster Energy",
+    "shortDesc": "Activates the Protosynthesis or Quark Drive Abilities. Single use.",
+    "desc": "Activates the Protosynthesis or Quark Drive Abilities. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 9
+    }
+  },
+  "bottlecap": {
+    "id": "bottlecap",
+    "name": "Bottle Cap",
+    "shortDesc": "Used for Hyper Training. One of a Pokemon's stats is calculated with an IV of 31.",
+    "desc": "Used for Hyper Training. One of a Pokemon's stats is calculated with an IV of 31.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 43,
+      "col": 8
+    }
+  },
+  "brightpowder": {
+    "id": "brightpowder",
+    "name": "Bright Powder",
+    "shortDesc": "The accuracy of attacks against the holder is 0.9×.",
+    "desc": "The accuracy of attacks against the holder is 0.9×.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 3,
+      "col": 3
+    }
+  },
+  "cameruptite": {
+    "id": "cameruptite",
+    "name": "Cameruptite",
+    "shortDesc": "If held by a Camerupt, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Camerupt, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "camerupt": "cameruptmega"
+    }
+  },
+  "cellbattery": {
+    "id": "cellbattery",
+    "name": "Cell Battery",
+    "shortDesc": "Raises holder's Attack by 1 if hit by an Electric-type attack. Single use.",
+    "desc": "Raises holder's Attack by 1 if hit by an Electric-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 3,
+      "col": 12
+    }
+  },
+  "chandelurite": {
+    "id": "chandelurite",
+    "name": "Chandelurite",
+    "shortDesc": "If held by a Chandelure, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Chandelure, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 13
+    },
+    "megaEvolutions": {
+      "chandelure": "chandeluremega"
+    }
+  },
+  "charcoal": {
+    "id": "charcoal",
+    "name": "Charcoal",
+    "shortDesc": "Holder's Fire-type attacks have 1.2× power.",
+    "desc": "Holder's Fire-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 3,
+      "col": 13
+    }
+  },
+  "charizarditex": {
+    "id": "charizarditex",
+    "name": "Charizardite X",
+    "shortDesc": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard X.",
+    "desc": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard X.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 9
+    },
+    "megaEvolutions": {
+      "charizard": "charizardmegax"
+    }
+  },
+  "charizarditey": {
+    "id": "charizarditey",
+    "name": "Charizardite Y",
+    "shortDesc": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y.",
+    "desc": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "charizard": "charizardmegay"
+    }
+  },
+  "chartiberry": {
+    "id": "chartiberry",
+    "name": "Charti Berry",
+    "shortDesc": "Halves damage taken from a supereffective Rock-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Rock-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 3,
+      "col": 14
+    }
+  },
+  "cheriberry": {
+    "id": "cheriberry",
+    "name": "Cheri Berry",
+    "shortDesc": "Holder cures itself if it is paralyzed. Single use.",
+    "desc": "Holder cures itself if it is paralyzed. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 3,
+      "col": 15
+    }
+  },
+  "chesnaughtite": {
+    "id": "chesnaughtite",
+    "name": "Chesnaughtite",
+    "shortDesc": "If held by a Chesnaught, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Chesnaught, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 14
+    },
+    "megaEvolutions": {
+      "chesnaught": "chesnaughtmega"
+    }
+  },
+  "chestoberry": {
+    "id": "chestoberry",
+    "name": "Chesto Berry",
+    "shortDesc": "Holder wakes up if it is asleep. Single use.",
+    "desc": "Holder wakes up if it is asleep. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 1
+    }
+  },
+  "chilanberry": {
+    "id": "chilanberry",
+    "name": "Chilan Berry",
+    "shortDesc": "Halves damage taken from a Normal-type attack. Single use.",
+    "desc": "Halves damage taken from a Normal-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 2
+    }
+  },
+  "chimechite": {
+    "id": "chimechite",
+    "name": "Chimechite",
+    "shortDesc": "If held by a Chimecho, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Chimecho, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "chimecho": "chimechomega"
+    }
+  },
+  "chippedpot": {
+    "id": "chippedpot",
+    "name": "Chipped Pot",
+    "shortDesc": "Evolves Sinistea-Antique into Polteageist-Antique when used.",
+    "desc": "Evolves Sinistea-Antique into Polteageist-Antique when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 45,
+      "col": 0
+    }
+  },
+  "choiceband": {
+    "id": "choiceband",
+    "name": "Choice Band",
+    "shortDesc": "Holder's Attack is 1.5×, but it can only select the first move it executes.",
+    "desc": "Holder's Attack is 1.5×, but it can only select the first move it executes.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 4
+    }
+  },
+  "choicescarf": {
+    "id": "choicescarf",
+    "name": "Choice Scarf",
+    "shortDesc": "Holder's Speed is 1.5×, but it can only select the first move it executes.",
+    "desc": "Holder's Speed is 1.5×, but it can only select the first move it executes.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 5
+    }
+  },
+  "choicespecs": {
+    "id": "choicespecs",
+    "name": "Choice Specs",
+    "shortDesc": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes.",
+    "desc": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 6
+    }
+  },
+  "chopleberry": {
+    "id": "chopleberry",
+    "name": "Chople Berry",
+    "shortDesc": "Halves damage taken from a supereffective Fighting-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Fighting-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 7
+    }
+  },
+  "clearamulet": {
+    "id": "clearamulet",
+    "name": "Clear Amulet",
+    "shortDesc": "Prevents other Pokemon from lowering the holder's stat stages.",
+    "desc": "Prevents other Pokemon from lowering the holder's stat stages.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 11
+    }
+  },
+  "clefablite": {
+    "id": "clefablite",
+    "name": "Clefablite",
+    "shortDesc": "If held by a Clefable, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Clefable, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "clefable": "clefablemega"
+    }
+  },
+  "cloversweet": {
+    "id": "cloversweet",
+    "name": "Clover Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 3
+    }
+  },
+  "cobaberry": {
+    "id": "cobaberry",
+    "name": "Coba Berry",
+    "shortDesc": "Halves damage taken from a supereffective Flying-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Flying-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 12
+    }
+  },
+  "colburberry": {
+    "id": "colburberry",
+    "name": "Colbur Berry",
+    "shortDesc": "Halves damage taken from a supereffective Dark-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Dark-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 4,
+      "col": 14
+    }
+  },
+  "cornerstonemask": {
+    "id": "cornerstonemask",
+    "name": "Cornerstone Mask",
+    "shortDesc": "Ogerpon-Cornerstone: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "desc": "Ogerpon-Cornerstone: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 6
+    }
+  },
+  "covertcloak": {
+    "id": "covertcloak",
+    "name": "Covert Cloak",
+    "shortDesc": "Holder is not affected by the secondary effect of another Pokemon's attack.",
+    "desc": "The holder is not affected by the secondary effect of another Pokemon's attack. Attacks with secondary effects that are prevented include those with a chance (even 100%) to paralyze, sleep, freeze, burn, poison, confuse, cause the holder to flinch, cause the holder's stat stages to be lowered, as well as Anchor Shot, Eerie Spell, Fling, Psychic Noise, Salt Cure, Spirit Shackle, Syrup Bomb, and Throat Chop. The effect of Sparkling Aria is prevented if the holder is the only target. Secondary effects added by King's Rock, Razor Fang, and the Poison Touch, Stench, and Toxic Chain Abilities are also prevented against the holder.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 14
+    }
+  },
+  "crabominite": {
+    "id": "crabominite",
+    "name": "Crabominite",
+    "shortDesc": "If held by a Crabominable, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Crabominable, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 11
+    },
+    "megaEvolutions": {
+      "crabominable": "crabominablemega"
+    }
+  },
+  "crackedpot": {
+    "id": "crackedpot",
+    "name": "Cracked Pot",
+    "shortDesc": "Evolves Sinistea into Polteageist when used.",
+    "desc": "Evolves Sinistea into Polteageist when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 15
+    }
+  },
+  "custapberry": {
+    "id": "custapberry",
+    "name": "Custap Berry",
+    "shortDesc": "Holder moves first in its priority bracket when at 1/4 max HP or less. Single use.",
+    "desc": "Holder moves first in its priority bracket when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 5,
+      "col": 6
+    }
+  },
+  "damprock": {
+    "id": "damprock",
+    "name": "Damp Rock",
+    "shortDesc": "Holder's use of Rain Dance lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Rain Dance lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 5,
+      "col": 8
+    }
+  },
+  "dawnstone": {
+    "id": "dawnstone",
+    "name": "Dawn Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves male Kirlia into Gallade and female Snorunt into Froslass when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 5,
+      "col": 12
+    }
+  },
+  "delphoxite": {
+    "id": "delphoxite",
+    "name": "Delphoxite",
+    "shortDesc": "If held by a Delphox, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Delphox, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "delphox": "delphoxmega"
+    }
+  },
+  "destinyknot": {
+    "id": "destinyknot",
+    "name": "Destiny Knot",
+    "shortDesc": "If holder becomes infatuated, the other Pokemon also becomes infatuated.",
+    "desc": "If holder becomes infatuated, the other Pokemon also becomes infatuated.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 5,
+      "col": 15
+    }
+  },
+  "diveball": {
+    "id": "diveball",
+    "name": "Dive Ball",
+    "shortDesc": "A Poke Ball that works especially well on Pokemon that live underwater.",
+    "desc": "A Poke Ball that works especially well on Pokemon that live underwater.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 5
+    }
+  },
+  "dracoplate": {
+    "id": "dracoplate",
+    "name": "Draco Plate",
+    "shortDesc": "Holder's Dragon-type attacks have 1.2× power. Judgment is Dragon type.",
+    "desc": "Holder's Dragon-type attacks have 1.2× power. Judgment is Dragon type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 9
+    }
+  },
+  "dragalgite": {
+    "id": "dragalgite",
+    "name": "Dragalgite",
+    "shortDesc": "If held by a Dragalge, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Dragalge, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 5
+    },
+    "megaEvolutions": {
+      "dragalge": "dragalgemega"
+    }
+  },
+  "dragonfang": {
+    "id": "dragonfang",
+    "name": "Dragon Fang",
+    "shortDesc": "Holder's Dragon-type attacks have 1.2× power.",
+    "desc": "Holder's Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 10
+    }
+  },
+  "dragoninite": {
+    "id": "dragoninite",
+    "name": "Dragoninite",
+    "shortDesc": "If held by a Dragonite, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Dragonite, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 3
+    },
+    "megaEvolutions": {
+      "dragonite": "dragonitemega"
+    }
+  },
+  "dragonscale": {
+    "id": "dragonscale",
+    "name": "Dragon Scale",
+    "shortDesc": "Evolves Seadra into Kingdra when traded.",
+    "desc": "Evolves Seadra into Kingdra when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 12
+    }
+  },
+  "drampanite": {
+    "id": "drampanite",
+    "name": "Drampanite",
+    "shortDesc": "If held by a Drampa, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Drampa, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 9
+    },
+    "megaEvolutions": {
+      "drampa": "drampamega"
+    }
+  },
+  "dreadplate": {
+    "id": "dreadplate",
+    "name": "Dread Plate",
+    "shortDesc": "Holder's Dark-type attacks have 1.2× power. Judgment is Dark type.",
+    "desc": "Holder's Dark-type attacks have 1.2× power. Judgment is Dark type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 14
+    }
+  },
+  "dreamball": {
+    "id": "dreamball",
+    "name": "Dream Ball",
+    "shortDesc": "A Poke Ball that makes it easier to catch wild Pokémon while they're asleep.",
+    "desc": "A Poke Ball that makes it easier to catch wild Pokémon while they're asleep.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 6,
+      "col": 15
+    }
+  },
+  "dubiousdisc": {
+    "id": "dubiousdisc",
+    "name": "Dubious Disc",
+    "shortDesc": "Evolves Porygon2 into Porygon-Z when traded.",
+    "desc": "Evolves Porygon2 into Porygon-Z when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 1
+    }
+  },
+  "duskball": {
+    "id": "duskball",
+    "name": "Dusk Ball",
+    "shortDesc": "A Poke Ball that makes it easier to catch wild Pokemon at night or in caves.",
+    "desc": "A Poke Ball that makes it easier to catch wild Pokemon at night or in caves.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 3
+    }
+  },
+  "duskstone": {
+    "id": "duskstone",
+    "name": "Dusk Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Murkrow into Honchkrow, Misdreavus into Mismagius, Lampent into Chandelure, and Doublade into Aegislash when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 4
+    }
+  },
+  "earthplate": {
+    "id": "earthplate",
+    "name": "Earth Plate",
+    "shortDesc": "Holder's Ground-type attacks have 1.2× power. Judgment is Ground type.",
+    "desc": "Holder's Ground-type attacks have 1.2× power. Judgment is Ground type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 5
+    }
+  },
+  "eelektrossite": {
+    "id": "eelektrossite",
+    "name": "Eelektrossite",
+    "shortDesc": "If held by an Eelektross, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Eelektross, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 12
+    },
+    "megaEvolutions": {
+      "eelektross": "eelektrossmega"
+    }
+  },
+  "ejectbutton": {
+    "id": "ejectbutton",
+    "name": "Eject Button",
+    "shortDesc": "If holder survives a hit, it immediately switches out to a chosen ally. Single use.",
+    "desc": "If holder survives a hit, it immediately switches out to a chosen ally. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 6
+    }
+  },
+  "ejectpack": {
+    "id": "ejectpack",
+    "name": "Eject Pack",
+    "shortDesc": "If the holder's stat stages are lowered, it switches to a chosen ally. Single use.",
+    "desc": "If the holder's stat stages are lowered, it switches to a chosen ally. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 10
+    }
+  },
+  "electirizer": {
+    "id": "electirizer",
+    "name": "Electirizer",
+    "shortDesc": "Evolves Electabuzz into Electivire when traded.",
+    "desc": "Evolves Electabuzz into Electivire when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 7
+    }
+  },
+  "electricseed": {
+    "id": "electricseed",
+    "name": "Electric Seed",
+    "shortDesc": "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use.",
+    "desc": "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 8
+    }
+  },
+  "emboarite": {
+    "id": "emboarite",
+    "name": "Emboarite",
+    "shortDesc": "If held by an Emboar, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Emboar, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 8
+    },
+    "megaEvolutions": {
+      "emboar": "emboarmega"
+    }
+  },
+  "enigmaberry": {
+    "id": "enigmaberry",
+    "name": "Enigma Berry",
+    "shortDesc": "Restores 1/4 max HP after holder is hit by a supereffective move. Single use.",
+    "desc": "Restores 1/4 max HP after holder is hit by a supereffective move. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 7,
+      "col": 12
+    }
+  },
+  "eviolite": {
+    "id": "eviolite",
+    "name": "Eviolite",
+    "shortDesc": "If holder's species can evolve, its Defense and Sp. Def are 1.5×.",
+    "desc": "If holder's species can evolve, its Defense and Sp. Def are 1.5×.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 2
+    }
+  },
+  "excadrite": {
+    "id": "excadrite",
+    "name": "Excadrite",
+    "shortDesc": "If held by an Excadrill, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Excadrill, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 9
+    },
+    "megaEvolutions": {
+      "excadrill": "excadrillmega"
+    }
+  },
+  "expertbelt": {
+    "id": "expertbelt",
+    "name": "Expert Belt",
+    "shortDesc": "Holder's attacks that are super effective against the target do 1.2× damage.",
+    "desc": "Holder's attacks that are super effective against the target do 1.2× damage.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 4
+    }
+  },
+  "fairyfeather": {
+    "id": "fairyfeather",
+    "name": "Fairy Feather",
+    "shortDesc": "Holder's Fairy-type attacks have 1.2× power.",
+    "desc": "Holder's Fairy-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 2
+    }
+  },
+  "falinksite": {
+    "id": "falinksite",
+    "name": "Falinksite",
+    "shortDesc": "If held by a Falinks, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Falinks, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "falinks": "falinksmega"
+    }
+  },
+  "fastball": {
+    "id": "fastball",
+    "name": "Fast Ball",
+    "shortDesc": "A Poke Ball that makes it easier to catch Pokemon which are quick to run away.",
+    "desc": "A Poke Ball that makes it easier to catch Pokemon which are quick to run away.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 9
+    }
+  },
+  "feraligite": {
+    "id": "feraligite",
+    "name": "Feraligite",
+    "shortDesc": "If held by a Feraligatr, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Feraligatr, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 5
+    },
+    "megaEvolutions": {
+      "feraligatr": "feraligatrmega"
+    }
+  },
+  "figyberry": {
+    "id": "figyberry",
+    "name": "Figy Berry",
+    "shortDesc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Atk Nature. Single use.",
+    "desc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Atk Nature. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 12
+    }
+  },
+  "firestone": {
+    "id": "firestone",
+    "name": "Fire Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Vulpix into Ninetales, Growlithe into Arcanine, Eevee into Flareon, and Pansear into Simisear when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 14
+    }
+  },
+  "fistplate": {
+    "id": "fistplate",
+    "name": "Fist Plate",
+    "shortDesc": "Holder's Fighting-type attacks have 1.2× power. Judgment is Fighting type.",
+    "desc": "Holder's Fighting-type attacks have 1.2× power. Judgment is Fighting type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 8,
+      "col": 15
+    }
+  },
+  "flameorb": {
+    "id": "flameorb",
+    "name": "Flame Orb",
+    "shortDesc": "At the end of every turn, this item attempts to burn the holder.",
+    "desc": "At the end of every turn, this item attempts to burn the holder.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 1
+    }
+  },
+  "flameplate": {
+    "id": "flameplate",
+    "name": "Flame Plate",
+    "shortDesc": "Holder's Fire-type attacks have 1.2× power. Judgment is Fire type.",
+    "desc": "Holder's Fire-type attacks have 1.2× power. Judgment is Fire type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 2
+    }
+  },
+  "floatstone": {
+    "id": "floatstone",
+    "name": "Float Stone",
+    "shortDesc": "Holder's weight is halved.",
+    "desc": "Holder's weight is halved.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 3
+    }
+  },
+  "floettite": {
+    "id": "floettite",
+    "name": "Floettite",
+    "shortDesc": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "floetteeternal": "floettemega"
+    }
+  },
+  "flowersweet": {
+    "id": "flowersweet",
+    "name": "Flower Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 4
+    }
+  },
+  "focusband": {
+    "id": "focusband",
+    "name": "Focus Band",
+    "shortDesc": "Holder has a 10% chance to survive an attack that would KO it with 1 HP.",
+    "desc": "Holder has a 10% chance to survive an attack that would KO it with 1 HP.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 6
+    }
+  },
+  "focussash": {
+    "id": "focussash",
+    "name": "Focus Sash",
+    "shortDesc": "If holder's HP is full, will survive an attack that would KO it with 1 HP. Single use.",
+    "desc": "If holder's HP is full, will survive an attack that would KO it with 1 HP. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 7
+    }
+  },
+  "friendball": {
+    "id": "friendball",
+    "name": "Friend Ball",
+    "shortDesc": "A Poke Ball that makes caught Pokemon more friendly.",
+    "desc": "A Poke Ball that makes caught Pokemon more friendly.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 9
+    }
+  },
+  "froslassite": {
+    "id": "froslassite",
+    "name": "Froslassite",
+    "shortDesc": "If held by a Froslass, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Froslass, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 7
+    },
+    "megaEvolutions": {
+      "froslass": "froslassmega"
+    }
+  },
+  "galaricacuff": {
+    "id": "galaricacuff",
+    "name": "Galarica Cuff",
+    "shortDesc": "Evolves Galarian Slowpoke into Galarian Slowbro when used.",
+    "desc": "Evolves Galarian Slowpoke into Galarian Slowbro when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 3
+    }
+  },
+  "galaricawreath": {
+    "id": "galaricawreath",
+    "name": "Galarica Wreath",
+    "shortDesc": "Evolves Galarian Slowpoke into Galarian Slowking when used.",
+    "desc": "Evolves Galarian Slowpoke into Galarian Slowking when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 4
+    }
+  },
+  "galladite": {
+    "id": "galladite",
+    "name": "Galladite",
+    "shortDesc": "If held by a Gallade, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Gallade, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 8
+    },
+    "megaEvolutions": {
+      "gallade": "gallademega"
+    }
+  },
+  "ganlonberry": {
+    "id": "ganlonberry",
+    "name": "Ganlon Berry",
+    "shortDesc": "Raises holder's Defense by 1 stage when at 1/4 max HP or less. Single use.",
+    "desc": "Raises holder's Defense by 1 stage when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 9,
+      "col": 14
+    }
+  },
+  "garchompite": {
+    "id": "garchompite",
+    "name": "Garchompite",
+    "shortDesc": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp.",
+    "desc": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 13
+    },
+    "megaEvolutions": {
+      "garchomp": "garchompmega"
+    }
+  },
+  "garchompitez": {
+    "id": "garchompitez",
+    "name": "Garchompite Z",
+    "shortDesc": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z.",
+    "desc": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 5
+    },
+    "megaEvolutions": {
+      "garchomp": "garchompmegaz"
+    }
+  },
+  "gardevoirite": {
+    "id": "gardevoirite",
+    "name": "Gardevoirite",
+    "shortDesc": "If held by a Gardevoir, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Gardevoir, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 11
+    },
+    "megaEvolutions": {
+      "gardevoir": "gardevoirmega"
+    }
+  },
+  "gengarite": {
+    "id": "gengarite",
+    "name": "Gengarite",
+    "shortDesc": "If held by a Gengar, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Gengar, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 12
+    },
+    "megaEvolutions": {
+      "gengar": "gengarmega"
+    }
+  },
+  "glalitite": {
+    "id": "glalitite",
+    "name": "Glalitite",
+    "shortDesc": "If held by a Glalie, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Glalie, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "glalie": "glaliemega"
+    }
+  },
+  "glimmoranite": {
+    "id": "glimmoranite",
+    "name": "Glimmoranite",
+    "shortDesc": "If held by a Glimmora, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Glimmora, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 32,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "glimmora": "glimmoramega"
+    }
+  },
+  "goldbottlecap": {
+    "id": "goldbottlecap",
+    "name": "Gold Bottle Cap",
+    "shortDesc": "Used for Hyper Training. All of a Pokemon's stats are calculated with an IV of 31.",
+    "desc": "Used for Hyper Training. All of a Pokemon's stats are calculated with an IV of 31.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 43,
+      "col": 9
+    }
+  },
+  "golisopite": {
+    "id": "golisopite",
+    "name": "Golisopite",
+    "shortDesc": "If held by a Golisopod, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Golisopod, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 12
+    },
+    "megaEvolutions": {
+      "golisopod": "golisopodmega"
+    }
+  },
+  "golurkite": {
+    "id": "golurkite",
+    "name": "Golurkite",
+    "shortDesc": "If held by a Golurk, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Golurk, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 9
+    },
+    "megaEvolutions": {
+      "golurk": "golurkmega"
+    }
+  },
+  "grassyseed": {
+    "id": "grassyseed",
+    "name": "Grassy Seed",
+    "shortDesc": "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use.",
+    "desc": "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 11
+    }
+  },
+  "greatball": {
+    "id": "greatball",
+    "name": "Great Ball",
+    "shortDesc": "A high-performance Ball that provides a higher catch rate than a Poke Ball.",
+    "desc": "A high-performance Ball that provides a higher catch rate than a Poke Ball.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 10,
+      "col": 14
+    }
+  },
+  "greninjite": {
+    "id": "greninjite",
+    "name": "Greninjite",
+    "shortDesc": "If held by a Greninja, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Greninja, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "greninja": "greninjamega"
+    }
+  },
+  "grepaberry": {
+    "id": "grepaberry",
+    "name": "Grepa Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 2
+    }
+  },
+  "gripclaw": {
+    "id": "gripclaw",
+    "name": "Grip Claw",
+    "shortDesc": "Holder's partial-trapping moves always last 7 turns.",
+    "desc": "Holder's partial-trapping moves always last 7 turns.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 3
+    }
+  },
+  "griseouscore": {
+    "id": "griseouscore",
+    "name": "Griseous Core",
+    "shortDesc": "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 7
+    }
+  },
+  "griseousorb": {
+    "id": "griseousorb",
+    "name": "Griseous Orb",
+    "shortDesc": "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Giratina, its Ghost- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 4
+    }
+  },
+  "gyaradosite": {
+    "id": "gyaradosite",
+    "name": "Gyaradosite",
+    "shortDesc": "If held by a Gyarados, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Gyarados, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 13
+    },
+    "megaEvolutions": {
+      "gyarados": "gyaradosmega"
+    }
+  },
+  "habanberry": {
+    "id": "habanberry",
+    "name": "Haban Berry",
+    "shortDesc": "Halves damage taken from a supereffective Dragon-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Dragon-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 9
+    }
+  },
+  "hardstone": {
+    "id": "hardstone",
+    "name": "Hard Stone",
+    "shortDesc": "Holder's Rock-type attacks have 1.2× power.",
+    "desc": "Holder's Rock-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 11
+    }
+  },
+  "hawluchanite": {
+    "id": "hawluchanite",
+    "name": "Hawluchanite",
+    "shortDesc": "If held by a Hawlucha, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Hawlucha, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "hawlucha": "hawluchamega"
+    }
+  },
+  "healball": {
+    "id": "healball",
+    "name": "Heal Ball",
+    "shortDesc": "A remedial Poke Ball that restores the caught Pokemon's HP and status problem.",
+    "desc": "A remedial Poke Ball that restores the caught Pokemon's HP and status problem.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 11,
+      "col": 12
+    }
+  },
+  "hearthflamemask": {
+    "id": "hearthflamemask",
+    "name": "Hearthflame Mask",
+    "shortDesc": "Ogerpon-Hearthflame: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "desc": "Ogerpon-Hearthflame: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 8
+    }
+  },
+  "heatranite": {
+    "id": "heatranite",
+    "name": "Heatranite",
+    "shortDesc": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 7
+    },
+    "megaEvolutions": {
+      "heatran": "heatranmega"
+    }
+  },
+  "heatrock": {
+    "id": "heatrock",
+    "name": "Heat Rock",
+    "shortDesc": "Holder's use of Sunny Day lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Sunny Day lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 12,
+      "col": 1
+    }
+  },
+  "heavyball": {
+    "id": "heavyball",
+    "name": "Heavy Ball",
+    "shortDesc": "A Poke Ball for catching very heavy Pokemon.",
+    "desc": "A Poke Ball for catching very heavy Pokemon.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 12,
+      "col": 2
+    }
+  },
+  "heavydutyboots": {
+    "id": "heavydutyboots",
+    "name": "Heavy-Duty Boots",
+    "shortDesc": "When switching in, the holder is unaffected by hazards on its side of the field.",
+    "desc": "When switching in, the holder is unaffected by hazards on its side of the field.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 11
+    }
+  },
+  "heracronite": {
+    "id": "heracronite",
+    "name": "Heracronite",
+    "shortDesc": "If held by a Heracross, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Heracross, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 14
+    },
+    "megaEvolutions": {
+      "heracross": "heracrossmega"
+    }
+  },
+  "hondewberry": {
+    "id": "hondewberry",
+    "name": "Hondew Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 13,
+      "col": 5
+    }
+  },
+  "houndoominite": {
+    "id": "houndoominite",
+    "name": "Houndoominite",
+    "shortDesc": "If held by a Houndoom, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Houndoom, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 36,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "houndoom": "houndoommega"
+    }
+  },
+  "iapapaberry": {
+    "id": "iapapaberry",
+    "name": "Iapapa Berry",
+    "shortDesc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Def Nature. Single use.",
+    "desc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Def Nature. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 13,
+      "col": 9
+    }
+  },
+  "icestone": {
+    "id": "icestone",
+    "name": "Ice Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Alolan Sandshrew into Alolan Sandslash, Alolan Vulpix into Alolan Ninetales, Eevee into Glaceon, and Galarian Darumaka into Galarian Darmanitan when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 43,
+      "col": 5
+    }
+  },
+  "icicleplate": {
+    "id": "icicleplate",
+    "name": "Icicle Plate",
+    "shortDesc": "Holder's Ice-type attacks have 1.2× power. Judgment is Ice type.",
+    "desc": "Holder's Ice-type attacks have 1.2× power. Judgment is Ice type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 13,
+      "col": 12
+    }
+  },
+  "icyrock": {
+    "id": "icyrock",
+    "name": "Icy Rock",
+    "shortDesc": "Holder's use of Snowscape lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Snowscape lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 13,
+      "col": 13
+    }
+  },
+  "insectplate": {
+    "id": "insectplate",
+    "name": "Insect Plate",
+    "shortDesc": "Holder's Bug-type attacks have 1.2× power. Judgment is Bug type.",
+    "desc": "Holder's Bug-type attacks have 1.2× power. Judgment is Bug type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 13,
+      "col": 15
+    }
+  },
+  "ironball": {
+    "id": "ironball",
+    "name": "Iron Ball",
+    "shortDesc": "Holder is grounded, Speed halved. If Flying type, takes neutral Ground damage.",
+    "desc": "Holder is grounded, Speed halved. If Flying type, takes neutral Ground damage.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 0
+    }
+  },
+  "ironplate": {
+    "id": "ironplate",
+    "name": "Iron Plate",
+    "shortDesc": "Holder's Steel-type attacks have 1.2× power. Judgment is Steel type.",
+    "desc": "Holder's Steel-type attacks have 1.2× power. Judgment is Steel type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 1
+    }
+  },
+  "jabocaberry": {
+    "id": "jabocaberry",
+    "name": "Jaboca Berry",
+    "shortDesc": "If holder is hit by a physical move, attacker loses 1/8 of its max HP. Single use.",
+    "desc": "If holder is hit by a physical move, attacker loses 1/8 of its max HP. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 6
+    }
+  },
+  "kangaskhanite": {
+    "id": "kangaskhanite",
+    "name": "Kangaskhanite",
+    "shortDesc": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "kangaskhan": "kangaskhanmega"
+    }
+  },
+  "kasibberry": {
+    "id": "kasibberry",
+    "name": "Kasib Berry",
+    "shortDesc": "Halves damage taken from a supereffective Ghost-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Ghost-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 9
+    }
+  },
+  "kebiaberry": {
+    "id": "kebiaberry",
+    "name": "Kebia Berry",
+    "shortDesc": "Halves damage taken from a supereffective Poison-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Poison-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 10
+    }
+  },
+  "keeberry": {
+    "id": "keeberry",
+    "name": "Kee Berry",
+    "shortDesc": "Raises holder's Defense by 1 stage after it is hit by a physical attack. Single use.",
+    "desc": "Raises holder's Defense by 1 stage after it is hit by a physical attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 1
+    }
+  },
+  "kelpsyberry": {
+    "id": "kelpsyberry",
+    "name": "Kelpsy Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 11
+    }
+  },
+  "kingsrock": {
+    "id": "kingsrock",
+    "name": "King's Rock",
+    "shortDesc": "Holder's attacks without a chance to flinch gain a 10% chance to flinch.",
+    "desc": "Holder's attacks without a chance to make the target flinch gain a 10% chance to make the target flinch. Evolves Poliwhirl into Politoed and Slowpoke into Slowking when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 12
+    }
+  },
+  "laggingtail": {
+    "id": "laggingtail",
+    "name": "Lagging Tail",
+    "shortDesc": "Holder moves last in its priority bracket.",
+    "desc": "Holder moves last in its priority bracket.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 13
+    }
+  },
+  "lansatberry": {
+    "id": "lansatberry",
+    "name": "Lansat Berry",
+    "shortDesc": "Holder gains the Focus Energy effect when at 1/4 max HP or less. Single use.",
+    "desc": "Holder gains the Focus Energy effect when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 14,
+      "col": 14
+    }
+  },
+  "latiasite": {
+    "id": "latiasite",
+    "name": "Latiasite",
+    "shortDesc": "If held by a Latias, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Latias, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 5
+    },
+    "megaEvolutions": {
+      "latias": "latiasmega"
+    }
+  },
+  "latiosite": {
+    "id": "latiosite",
+    "name": "Latiosite",
+    "shortDesc": "If held by a Latios, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Latios, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "latios": "latiosmega"
+    }
+  },
+  "leafstone": {
+    "id": "leafstone",
+    "name": "Leaf Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Gloom into Vileplume, Weepinbell into Victreebel, Exeggcute into Exeggutor or Alolan Exeggutor, Eevee into Leafeon, Nuzleaf into Shiftry, and Pansage into Simisage when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 1
+    }
+  },
+  "leek": {
+    "id": "leek",
+    "name": "Leek",
+    "shortDesc": "If held by a Farfetch’d or Sirfetch’d, its critical hit ratio is raised by 2 stages.",
+    "desc": "If held by a Farfetch’d or Sirfetch’d, its critical hit ratio is raised by 2 stages.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 11
+    }
+  },
+  "leftovers": {
+    "id": "leftovers",
+    "name": "Leftovers",
+    "shortDesc": "At the end of every turn, holder restores 1/16 of its max HP.",
+    "desc": "At the end of every turn, holder restores 1/16 of its max HP.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 2
+    }
+  },
+  "leppaberry": {
+    "id": "leppaberry",
+    "name": "Leppa Berry",
+    "shortDesc": "Restores 10 PP to the first of the holder's moves to reach 0 PP. Single use.",
+    "desc": "Restores 10 PP to the first of the holder's moves to reach 0 PP. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 4
+    }
+  },
+  "levelball": {
+    "id": "levelball",
+    "name": "Level Ball",
+    "shortDesc": "A Poke Ball for catching Pokemon that are a lower level than your own.",
+    "desc": "A Poke Ball for catching Pokemon that are a lower level than your own.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 6
+    }
+  },
+  "liechiberry": {
+    "id": "liechiberry",
+    "name": "Liechi Berry",
+    "shortDesc": "Raises holder's Attack by 1 stage when at 1/4 max HP or less. Single use.",
+    "desc": "Raises holder's Attack by 1 stage when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 8
+    }
+  },
+  "lifeorb": {
+    "id": "lifeorb",
+    "name": "Life Orb",
+    "shortDesc": "Holder's attacks do 1.3× damage, and it loses 1/10 its max HP after the attack.",
+    "desc": "Holder's attacks do 1.3× damage, and it loses 1/10 its max HP after the attack.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 9
+    }
+  },
+  "lightball": {
+    "id": "lightball",
+    "name": "Light Ball",
+    "shortDesc": "If held by a Pikachu, its Attack and Sp. Atk are doubled.",
+    "desc": "If held by a Pikachu, its Attack and Sp. Atk are doubled.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 11
+    }
+  },
+  "lightclay": {
+    "id": "lightclay",
+    "name": "Light Clay",
+    "shortDesc": "Holder's use of Aurora Veil, Light Screen, or Reflect lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Aurora Veil, Light Screen, or Reflect lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 15,
+      "col": 12
+    }
+  },
+  "loadeddice": {
+    "id": "loadeddice",
+    "name": "Loaded Dice",
+    "shortDesc": "Holder's moves that hit 2-5 times hit 4-5 times; Population Bomb hits 4-10 times.",
+    "desc": "The holder's moves that normally hit 2 to 5 times instead hit 4 or 5 times. If the first hit is successful, the holder's use of Triple Kick or Triple Axel hits 3 times, and Population Bomb hits 4 to 10 times, at random.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 15
+    }
+  },
+  "lopunnite": {
+    "id": "lopunnite",
+    "name": "Lopunnite",
+    "shortDesc": "If held by a Lopunny, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Lopunny, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "lopunny": "lopunnymega"
+    }
+  },
+  "loveball": {
+    "id": "loveball",
+    "name": "Love Ball",
+    "shortDesc": "Poke Ball for catching Pokemon that are the opposite gender of your Pokemon.",
+    "desc": "Poke Ball for catching Pokemon that are the opposite gender of your Pokemon.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 16,
+      "col": 2
+    }
+  },
+  "lovesweet": {
+    "id": "lovesweet",
+    "name": "Love Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 1
+    }
+  },
+  "lucarionite": {
+    "id": "lucarionite",
+    "name": "Lucarionite",
+    "shortDesc": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario in battle.",
+    "desc": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "lucario": "lucariomega"
+    }
+  },
+  "lucarionitez": {
+    "id": "lucarionitez",
+    "name": "Lucarionite Z",
+    "shortDesc": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle.",
+    "desc": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "lucario": "lucariomegaz"
+    }
+  },
+  "lumberry": {
+    "id": "lumberry",
+    "name": "Lum Berry",
+    "shortDesc": "Holder cures itself if it has a non-volatile status or is confused. Single use.",
+    "desc": "Holder cures itself if it has a non-volatile status or is confused. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 16,
+      "col": 6
+    }
+  },
+  "luminousmoss": {
+    "id": "luminousmoss",
+    "name": "Luminous Moss",
+    "shortDesc": "Raises holder's Sp. Def by 1 stage if hit by a Water-type attack. Single use.",
+    "desc": "Raises holder's Sp. Def by 1 stage if hit by a Water-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 3
+    }
+  },
+  "lureball": {
+    "id": "lureball",
+    "name": "Lure Ball",
+    "shortDesc": "A Poke Ball for catching Pokemon hooked by a Rod when fishing.",
+    "desc": "A Poke Ball for catching Pokemon hooked by a Rod when fishing.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 16,
+      "col": 8
+    }
+  },
+  "lustrousglobe": {
+    "id": "lustrousglobe",
+    "name": "Lustrous Globe",
+    "shortDesc": "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 6
+    }
+  },
+  "lustrousorb": {
+    "id": "lustrousorb",
+    "name": "Lustrous Orb",
+    "shortDesc": "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
+    "desc": "If held by a Palkia, its Water- and Dragon-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 16,
+      "col": 9
+    }
+  },
+  "luxuryball": {
+    "id": "luxuryball",
+    "name": "Luxury Ball",
+    "shortDesc": "A comfortable Poke Ball that makes a caught wild Pokemon quickly grow friendly.",
+    "desc": "A comfortable Poke Ball that makes a caught wild Pokemon quickly grow friendly.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 16,
+      "col": 10
+    }
+  },
+  "magmarizer": {
+    "id": "magmarizer",
+    "name": "Magmarizer",
+    "shortDesc": "Evolves Magmar into Magmortar when traded.",
+    "desc": "Evolves Magmar into Magmortar when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 0
+    }
+  },
+  "magnet": {
+    "id": "magnet",
+    "name": "Magnet",
+    "shortDesc": "Holder's Electric-type attacks have 1.2× power.",
+    "desc": "Holder's Electric-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 1
+    }
+  },
+  "magoberry": {
+    "id": "magoberry",
+    "name": "Mago Berry",
+    "shortDesc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Spe Nature. Single use.",
+    "desc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Spe Nature. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 2
+    }
+  },
+  "malamarite": {
+    "id": "malamarite",
+    "name": "Malamarite",
+    "shortDesc": "If held by a Malamar, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Malamar, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 3
+    },
+    "megaEvolutions": {
+      "malamar": "malamarmega"
+    }
+  },
+  "maliciousarmor": {
+    "id": "maliciousarmor",
+    "name": "Malicious Armor",
+    "shortDesc": "Evolves Charcadet into Ceruledge when used.",
+    "desc": "Evolves Charcadet into Ceruledge when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 8
+    }
+  },
+  "manectite": {
+    "id": "manectite",
+    "name": "Manectite",
+    "shortDesc": "If held by a Manectric, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Manectric, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "manectric": "manectricmega"
+    }
+  },
+  "marangaberry": {
+    "id": "marangaberry",
+    "name": "Maranga Berry",
+    "shortDesc": "Raises holder's Sp. Def by 1 stage after it is hit by a special attack. Single use.",
+    "desc": "Raises holder's Sp. Def by 1 stage after it is hit by a special attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 5
+    }
+  },
+  "masterball": {
+    "id": "masterball",
+    "name": "Master Ball",
+    "shortDesc": "The best Ball with the ultimate performance. It will catch any wild Pokemon.",
+    "desc": "The best Ball with the ultimate performance. It will catch any wild Pokemon.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 4
+    }
+  },
+  "masterpieceteacup": {
+    "id": "masterpieceteacup",
+    "name": "Masterpiece Teacup",
+    "shortDesc": "Evolves Poltchageist-Artisan into Sinistcha-Masterpiece when used.",
+    "desc": "Evolves Poltchageist-Artisan into Sinistcha-Masterpiece when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 5
+    }
+  },
+  "mawilite": {
+    "id": "mawilite",
+    "name": "Mawilite",
+    "shortDesc": "If held by a Mawile, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Mawile, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "mawile": "mawilemega"
+    }
+  },
+  "meadowplate": {
+    "id": "meadowplate",
+    "name": "Meadow Plate",
+    "shortDesc": "Holder's Grass-type attacks have 1.2× power. Judgment is Grass type.",
+    "desc": "Holder's Grass-type attacks have 1.2× power. Judgment is Grass type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 10
+    }
+  },
+  "medichamite": {
+    "id": "medichamite",
+    "name": "Medichamite",
+    "shortDesc": "If held by a Medicham, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Medicham, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 7
+    },
+    "megaEvolutions": {
+      "medicham": "medichammega"
+    }
+  },
+  "meganiumite": {
+    "id": "meganiumite",
+    "name": "Meganiumite",
+    "shortDesc": "If held by a Meganium, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Meganium, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "meganium": "meganiummega"
+    }
+  },
+  "mentalherb": {
+    "id": "mentalherb",
+    "name": "Mental Herb",
+    "shortDesc": "Cures holder of Attract, Disable, Encore, Heal Block, Taunt, Torment. Single use.",
+    "desc": "Cures holder of Attract, Disable, Encore, Heal Block, Taunt, Torment. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 13
+    }
+  },
+  "meowsticite": {
+    "id": "meowsticite",
+    "name": "Meowsticite",
+    "shortDesc": "If held by a Meowstic, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Meowstic, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "meowstic": "meowsticmmega",
+      "meowsticf": "meowsticfmega"
+    }
+  },
+  "metagrossite": {
+    "id": "metagrossite",
+    "name": "Metagrossite",
+    "shortDesc": "If held by a Metagross, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Metagross, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "metagross": "metagrossmega"
+    }
+  },
+  "metalalloy": {
+    "id": "metalalloy",
+    "name": "Metal Alloy",
+    "shortDesc": "Evolves Duraludon into Archaludon when used.",
+    "desc": "Evolves Duraludon into Archaludon when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 9
+    }
+  },
+  "metalcoat": {
+    "id": "metalcoat",
+    "name": "Metal Coat",
+    "shortDesc": "Holder's Steel-type attacks have 1.2× power.",
+    "desc": "Holder's Steel-type attacks have 1.2× power. Evolves Onix into Steelix and Scyther into Scizor when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 17,
+      "col": 14
+    }
+  },
+  "metronome": {
+    "id": "metronome",
+    "name": "Metronome",
+    "shortDesc": "Damage of moves used on consecutive turns is increased. Max 2× after 5 turns.",
+    "desc": "Damage of moves used on consecutive turns is increased. Max 2× after 5 turns.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 1
+    }
+  },
+  "micleberry": {
+    "id": "micleberry",
+    "name": "Micle Berry",
+    "shortDesc": "Holder's next move has 1.2× accuracy when at 1/4 max HP or less. Single use.",
+    "desc": "Holder's next move has 1.2× accuracy when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 2
+    }
+  },
+  "mindplate": {
+    "id": "mindplate",
+    "name": "Mind Plate",
+    "shortDesc": "Holder's Psychic-type attacks have 1.2× power. Judgment is Psychic type.",
+    "desc": "Holder's Psychic-type attacks have 1.2× power. Judgment is Psychic type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 3
+    }
+  },
+  "miracleseed": {
+    "id": "miracleseed",
+    "name": "Miracle Seed",
+    "shortDesc": "Holder's Grass-type attacks have 1.2× power.",
+    "desc": "Holder's Grass-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 4
+    }
+  },
+  "mirrorherb": {
+    "id": "mirrorherb",
+    "name": "Mirror Herb",
+    "shortDesc": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
+    "desc": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 12
+    }
+  },
+  "mistyseed": {
+    "id": "mistyseed",
+    "name": "Misty Seed",
+    "shortDesc": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+    "desc": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 10
+    }
+  },
+  "moonball": {
+    "id": "moonball",
+    "name": "Moon Ball",
+    "shortDesc": "A Poke Ball for catching Pokemon that evolve using the Moon Stone.",
+    "desc": "A Poke Ball for catching Pokemon that evolve using the Moon Stone.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 6
+    }
+  },
+  "moonstone": {
+    "id": "moonstone",
+    "name": "Moon Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Nidorina into Nidoqueen, Nidorino into Nidoking, Clefairy into Clefable, Jigglypuff into Wigglytuff, Skitty into Delcatty, and Munna into Musharna when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 7
+    }
+  },
+  "muscleband": {
+    "id": "muscleband",
+    "name": "Muscle Band",
+    "shortDesc": "Holder's physical attacks have 1.1× power.",
+    "desc": "Holder's physical attacks have 1.1× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 9
+    }
+  },
+  "mysticwater": {
+    "id": "mysticwater",
+    "name": "Mystic Water",
+    "shortDesc": "Holder's Water-type attacks have 1.2× power.",
+    "desc": "Holder's Water-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 12
+    }
+  },
+  "nestball": {
+    "id": "nestball",
+    "name": "Nest Ball",
+    "shortDesc": "A Poke Ball that works especially well on weaker Pokemon in the wild.",
+    "desc": "A Poke Ball that works especially well on weaker Pokemon in the wild.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 18,
+      "col": 15
+    }
+  },
+  "netball": {
+    "id": "netball",
+    "name": "Net Ball",
+    "shortDesc": "A Poke Ball that works especially well on Water- and Bug-type Pokemon.",
+    "desc": "A Poke Ball that works especially well on Water- and Bug-type Pokemon.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 19,
+      "col": 0
+    }
+  },
+  "nevermeltice": {
+    "id": "nevermeltice",
+    "name": "Never-Melt Ice",
+    "shortDesc": "Holder's Ice-type attacks have 1.2× power.",
+    "desc": "Holder's Ice-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 19,
+      "col": 1
+    }
+  },
+  "normalgem": {
+    "id": "normalgem",
+    "name": "Normal Gem",
+    "shortDesc": "Holder's first successful Normal-type attack will have 1.3× power. Single use.",
+    "desc": "Holder's first successful Normal-type attack will have 1.3× power. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 19,
+      "col": 3
+    }
+  },
+  "occaberry": {
+    "id": "occaberry",
+    "name": "Occa Berry",
+    "shortDesc": "Halves damage taken from a supereffective Fire-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Fire-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 19,
+      "col": 7
+    }
+  },
+  "oranberry": {
+    "id": "oranberry",
+    "name": "Oran Berry",
+    "shortDesc": "Restores 10 HP when at 1/2 max HP or less. Single use.",
+    "desc": "Restores 10 HP when at 1/2 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 19,
+      "col": 15
+    }
+  },
+  "ovalstone": {
+    "id": "ovalstone",
+    "name": "Oval Stone",
+    "shortDesc": "Evolves Happiny into Chansey when held and leveled up during the day.",
+    "desc": "Evolves Happiny into Chansey when held and leveled up during the day.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 1
+    }
+  },
+  "passhoberry": {
+    "id": "passhoberry",
+    "name": "Passho Berry",
+    "shortDesc": "Halves damage taken from a supereffective Water-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Water-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 9
+    }
+  },
+  "payapaberry": {
+    "id": "payapaberry",
+    "name": "Payapa Berry",
+    "shortDesc": "Halves damage taken from a supereffective Psychic-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Psychic-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 10
+    }
+  },
+  "pechaberry": {
+    "id": "pechaberry",
+    "name": "Pecha Berry",
+    "shortDesc": "Holder is cured if it is poisoned. Single use.",
+    "desc": "Holder is cured if it is poisoned. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 13
+    }
+  },
+  "persimberry": {
+    "id": "persimberry",
+    "name": "Persim Berry",
+    "shortDesc": "Holder is cured if it is confused. Single use.",
+    "desc": "Holder is cured if it is confused. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 14
+    }
+  },
+  "petayaberry": {
+    "id": "petayaberry",
+    "name": "Petaya Berry",
+    "shortDesc": "Raises holder's Sp. Atk by 1 stage when at 1/4 max HP or less. Single use.",
+    "desc": "Raises holder's Sp. Atk by 1 stage when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 20,
+      "col": 15
+    }
+  },
+  "pidgeotite": {
+    "id": "pidgeotite",
+    "name": "Pidgeotite",
+    "shortDesc": "If held by a Pidgeot, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Pidgeot, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 14
+    },
+    "megaEvolutions": {
+      "pidgeot": "pidgeotmega"
+    }
+  },
+  "pinsirite": {
+    "id": "pinsirite",
+    "name": "Pinsirite",
+    "shortDesc": "If held by a Pinsir, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Pinsir, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "pinsir": "pinsirmega"
+    }
+  },
+  "pixieplate": {
+    "id": "pixieplate",
+    "name": "Pixie Plate",
+    "shortDesc": "Holder's Fairy-type attacks have 1.2× power. Judgment is Fairy type.",
+    "desc": "Holder's Fairy-type attacks have 1.2× power. Judgment is Fairy type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 38,
+      "col": 2
+    }
+  },
+  "poisonbarb": {
+    "id": "poisonbarb",
+    "name": "Poison Barb",
+    "shortDesc": "Holder's Poison-type attacks have 1.2× power.",
+    "desc": "Holder's Poison-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 21,
+      "col": 7
+    }
+  },
+  "pokeball": {
+    "id": "pokeball",
+    "name": "Poke Ball",
+    "shortDesc": "A device for catching wild Pokemon. It is designed as a capsule system.",
+    "desc": "A device for catching wild Pokemon. It is designed as a capsule system.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 21,
+      "col": 9
+    }
+  },
+  "pomegberry": {
+    "id": "pomegberry",
+    "name": "Pomeg Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 21,
+      "col": 15
+    }
+  },
+  "poweranklet": {
+    "id": "poweranklet",
+    "name": "Power Anklet",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 2
+    }
+  },
+  "powerband": {
+    "id": "powerband",
+    "name": "Power Band",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 3
+    }
+  },
+  "powerbelt": {
+    "id": "powerbelt",
+    "name": "Power Belt",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 4
+    }
+  },
+  "powerbracer": {
+    "id": "powerbracer",
+    "name": "Power Bracer",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 5
+    }
+  },
+  "powerherb": {
+    "id": "powerherb",
+    "name": "Power Herb",
+    "shortDesc": "Holder's two-turn moves complete in one turn (except Sky Drop). Single use.",
+    "desc": "Holder's two-turn moves complete in one turn (except Sky Drop). Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 6
+    }
+  },
+  "powerlens": {
+    "id": "powerlens",
+    "name": "Power Lens",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 7
+    }
+  },
+  "powerweight": {
+    "id": "powerweight",
+    "name": "Power Weight",
+    "shortDesc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "desc": "Holder's Speed is halved. The Klutz Ability does not ignore this effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 8
+    }
+  },
+  "premierball": {
+    "id": "premierball",
+    "name": "Premier Ball",
+    "shortDesc": "A rare Poke Ball that has been crafted to commemorate an event.",
+    "desc": "A rare Poke Ball that has been crafted to commemorate an event.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 11
+    }
+  },
+  "prettyfeather": {
+    "id": "prettyfeather",
+    "name": "Pretty Feather",
+    "shortDesc": "Though this feather is beautiful, it's just a regular feather and has no effect.",
+    "desc": "Though this feather is beautiful, it's just a regular feather and has no effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 0,
+      "col": 1
+    }
+  },
+  "prismscale": {
+    "id": "prismscale",
+    "name": "Prism Scale",
+    "shortDesc": "Evolves Feebas into Milotic when traded.",
+    "desc": "Evolves Feebas into Milotic when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 13
+    }
+  },
+  "protectivepads": {
+    "id": "protectivepads",
+    "name": "Protective Pads",
+    "shortDesc": "Holder's moves are protected from adverse contact effects, except Pickpocket.",
+    "desc": "Holder's moves are protected from adverse contact effects, except Pickpocket.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 7
+    }
+  },
+  "protector": {
+    "id": "protector",
+    "name": "Protector",
+    "shortDesc": "Evolves Rhydon into Rhyperior when traded.",
+    "desc": "Evolves Rhydon into Rhyperior when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 22,
+      "col": 15
+    }
+  },
+  "psychicseed": {
+    "id": "psychicseed",
+    "name": "Psychic Seed",
+    "shortDesc": "If the terrain is Psychic Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+    "desc": "If the terrain is Psychic Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 9
+    }
+  },
+  "punchingglove": {
+    "id": "punchingglove",
+    "name": "Punching Glove",
+    "shortDesc": "Holder's punch-based attacks have 1.1× power and do not make contact.",
+    "desc": "Holder's punch-based attacks have 1.1× power and do not make contact.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 46,
+      "col": 13
+    }
+  },
+  "pyroarite": {
+    "id": "pyroarite",
+    "name": "Pyroarite",
+    "shortDesc": "If held by a Pyroar, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Pyroar, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 35,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "pyroar": "pyroarmega"
+    }
+  },
+  "qualotberry": {
+    "id": "qualotberry",
+    "name": "Qualot Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 3
+    }
+  },
+  "quickball": {
+    "id": "quickball",
+    "name": "Quick Ball",
+    "shortDesc": "A Poke Ball that provides a better catch rate at the start of a wild encounter.",
+    "desc": "A Poke Ball that provides a better catch rate at the start of a wild encounter.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 4
+    }
+  },
+  "quickclaw": {
+    "id": "quickclaw",
+    "name": "Quick Claw",
+    "shortDesc": "Each turn, holder has a 20% chance to move first in its priority bracket.",
+    "desc": "Each turn, holder has a 20% chance to move first in its priority bracket.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 5
+    }
+  },
+  "raichunitex": {
+    "id": "raichunitex",
+    "name": "Raichunite X",
+    "shortDesc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle.",
+    "desc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "raichu": "raichumegax"
+    }
+  },
+  "raichunitey": {
+    "id": "raichunitey",
+    "name": "Raichunite Y",
+    "shortDesc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle.",
+    "desc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "raichu": "raichumegay"
+    }
+  },
+  "rarebone": {
+    "id": "rarebone",
+    "name": "Rare Bone",
+    "shortDesc": "No competitive use other than when used with Fling.",
+    "desc": "No competitive use other than when used with Fling.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 11
+    }
+  },
+  "rawstberry": {
+    "id": "rawstberry",
+    "name": "Rawst Berry",
+    "shortDesc": "Holder is cured if it is burned. Single use.",
+    "desc": "Holder is cured if it is burned. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 13
+    }
+  },
+  "razorclaw": {
+    "id": "razorclaw",
+    "name": "Razor Claw",
+    "shortDesc": "Holder's critical hit ratio is raised by 1 stage.",
+    "desc": "Holder's critical hit ratio is raised by 1 stage. Evolves Sneasel into Weavile when held and leveled up during the night.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 14
+    }
+  },
+  "razorfang": {
+    "id": "razorfang",
+    "name": "Razor Fang",
+    "shortDesc": "Holder's attacks without a chance to flinch gain a 10% chance to flinch.",
+    "desc": "Holder's attacks without a chance to make the target flinch gain a 10% chance to make the target flinch. Evolves Gligar into Gliscor when held and leveled up during the night.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 23,
+      "col": 15
+    }
+  },
+  "reapercloth": {
+    "id": "reapercloth",
+    "name": "Reaper Cloth",
+    "shortDesc": "Evolves Dusclops into Dusknoir when traded.",
+    "desc": "Evolves Dusclops into Dusknoir when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 24,
+      "col": 1
+    }
+  },
+  "redcard": {
+    "id": "redcard",
+    "name": "Red Card",
+    "shortDesc": "If holder survives a hit, attacker is forced to switch to a random ally. Single use.",
+    "desc": "If holder survives a hit, attacker is forced to switch to a random ally. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 24,
+      "col": 3
+    }
+  },
+  "repeatball": {
+    "id": "repeatball",
+    "name": "Repeat Ball",
+    "shortDesc": "A Poke Ball that works well on Pokemon species that were previously caught.",
+    "desc": "A Poke Ball that works well on Pokemon species that were previously caught.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 25,
+      "col": 1
+    }
+  },
+  "ribbonsweet": {
+    "id": "ribbonsweet",
+    "name": "Ribbon Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 6
+    }
+  },
+  "rindoberry": {
+    "id": "rindoberry",
+    "name": "Rindo Berry",
+    "shortDesc": "Halves damage taken from a supereffective Grass-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Grass-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 25,
+      "col": 9
+    }
+  },
+  "ringtarget": {
+    "id": "ringtarget",
+    "name": "Ring Target",
+    "shortDesc": "The holder's type immunities granted solely by its typing are negated.",
+    "desc": "The holder's type immunities granted solely by its typing are negated.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 25,
+      "col": 10
+    }
+  },
+  "rockyhelmet": {
+    "id": "rockyhelmet",
+    "name": "Rocky Helmet",
+    "shortDesc": "If holder is hit by a contact move, the attacker loses 1/6 of its max HP.",
+    "desc": "If holder is hit by a contact move, the attacker loses 1/6 of its max HP.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 26,
+      "col": 1
+    }
+  },
+  "roomservice": {
+    "id": "roomservice",
+    "name": "Room Service",
+    "shortDesc": "If Trick Room is active, the holder's Speed is lowered by 1 stage. Single use.",
+    "desc": "If Trick Room is active, the holder's Speed is lowered by 1 stage. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 13
+    }
+  },
+  "roseliberry": {
+    "id": "roseliberry",
+    "name": "Roseli Berry",
+    "shortDesc": "Halves damage taken from a supereffective Fairy-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Fairy-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 11
+    }
+  },
+  "rowapberry": {
+    "id": "rowapberry",
+    "name": "Rowap Berry",
+    "shortDesc": "If holder is hit by a special move, attacker loses 1/8 of its max HP. Single use.",
+    "desc": "If holder is hit by a special move, attacker loses 1/8 of its max HP. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 26,
+      "col": 4
+    }
+  },
+  "rustedshield": {
+    "id": "rustedshield",
+    "name": "Rusted Shield",
+    "shortDesc": "If held by a Zamazenta, this item changes its forme to Crowned Shield.",
+    "desc": "If held by a Zamazenta, this item changes its forme to Crowned Shield.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 43,
+      "col": 11
+    }
+  },
+  "rustedsword": {
+    "id": "rustedsword",
+    "name": "Rusted Sword",
+    "shortDesc": "If held by a Zacian, this item changes its forme to Crowned Sword.",
+    "desc": "If held by a Zacian, this item changes its forme to Crowned Sword.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 43,
+      "col": 10
+    }
+  },
+  "sablenite": {
+    "id": "sablenite",
+    "name": "Sablenite",
+    "shortDesc": "If held by a Sableye, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Sableye, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "sableye": "sableyemega"
+    }
+  },
+  "safariball": {
+    "id": "safariball",
+    "name": "Safari Ball",
+    "shortDesc": "A special Poke Ball that is used only in the Safari Zone and Great Marsh.",
+    "desc": "A special Poke Ball that is used only in the Safari Zone and Great Marsh.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 26,
+      "col": 9
+    }
+  },
+  "safetygoggles": {
+    "id": "safetygoggles",
+    "name": "Safety Goggles",
+    "shortDesc": "Holder is immune to powder moves and damage from Sandstorm or Hail.",
+    "desc": "Holder is immune to powder moves and damage from Sandstorm or Hail.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 12
+    }
+  },
+  "salacberry": {
+    "id": "salacberry",
+    "name": "Salac Berry",
+    "shortDesc": "Raises holder's Speed by 1 stage when at 1/4 max HP or less. Single use.",
+    "desc": "Raises holder's Speed by 1 stage when at 1/4 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 26,
+      "col": 10
+    }
+  },
+  "salamencite": {
+    "id": "salamencite",
+    "name": "Salamencite",
+    "shortDesc": "If held by a Salamence, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Salamence, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 39,
+      "col": 3
+    },
+    "megaEvolutions": {
+      "salamence": "salamencemega"
+    }
+  },
+  "sceptilite": {
+    "id": "sceptilite",
+    "name": "Sceptilite",
+    "shortDesc": "If held by a Sceptile, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Sceptile, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 5
+    },
+    "megaEvolutions": {
+      "sceptile": "sceptilemega"
+    }
+  },
+  "scizorite": {
+    "id": "scizorite",
+    "name": "Scizorite",
+    "shortDesc": "If held by a Scizor, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Scizor, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 13
+    },
+    "megaEvolutions": {
+      "scizor": "scizormega"
+    }
+  },
+  "scolipite": {
+    "id": "scolipite",
+    "name": "Scolipite",
+    "shortDesc": "If held by a Scolipede, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Scolipede, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 10
+    },
+    "megaEvolutions": {
+      "scolipede": "scolipedemega"
+    }
+  },
+  "scopelens": {
+    "id": "scopelens",
+    "name": "Scope Lens",
+    "shortDesc": "Holder's critical hit ratio is raised by 1 stage.",
+    "desc": "Holder's critical hit ratio is raised by 1 stage.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 26,
+      "col": 13
+    }
+  },
+  "scovillainite": {
+    "id": "scovillainite",
+    "name": "Scovillainite",
+    "shortDesc": "If held by a Scovillain, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Scovillain, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "scovillain": "scovillainmega"
+    }
+  },
+  "scraftinite": {
+    "id": "scraftinite",
+    "name": "Scraftinite",
+    "shortDesc": "If held by a Scrafty, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Scrafty, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 11
+    },
+    "megaEvolutions": {
+      "scrafty": "scraftymega"
+    }
+  },
+  "sharpbeak": {
+    "id": "sharpbeak",
+    "name": "Sharp Beak",
+    "shortDesc": "Holder's Flying-type attacks have 1.2× power.",
+    "desc": "Holder's Flying-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 4
+    }
+  },
+  "sharpedonite": {
+    "id": "sharpedonite",
+    "name": "Sharpedonite",
+    "shortDesc": "If held by a Sharpedo, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Sharpedo, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 11
+    },
+    "megaEvolutions": {
+      "sharpedo": "sharpedomega"
+    }
+  },
+  "shedshell": {
+    "id": "shedshell",
+    "name": "Shed Shell",
+    "shortDesc": "Holder cannot be prevented from choosing to switch out by any effect.",
+    "desc": "Holder cannot be prevented from choosing to switch out by any effect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 5
+    }
+  },
+  "shellbell": {
+    "id": "shellbell",
+    "name": "Shell Bell",
+    "shortDesc": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon.",
+    "desc": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 6
+    }
+  },
+  "shinystone": {
+    "id": "shinystone",
+    "name": "Shiny Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Togetic into Togekiss, Roselia into Roserade, Minccino into Cinccino, and Floette into Florges when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 7
+    }
+  },
+  "shucaberry": {
+    "id": "shucaberry",
+    "name": "Shuca Berry",
+    "shortDesc": "Halves damage taken from a supereffective Ground-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Ground-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 11
+    }
+  },
+  "silkscarf": {
+    "id": "silkscarf",
+    "name": "Silk Scarf",
+    "shortDesc": "Holder's Normal-type attacks have 1.2× power.",
+    "desc": "Holder's Normal-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 12
+    }
+  },
+  "silverpowder": {
+    "id": "silverpowder",
+    "name": "Silver Powder",
+    "shortDesc": "Holder's Bug-type attacks have 1.2× power.",
+    "desc": "Holder's Bug-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 27,
+      "col": 15
+    }
+  },
+  "sitrusberry": {
+    "id": "sitrusberry",
+    "name": "Sitrus Berry",
+    "shortDesc": "Restores 1/4 max HP when at 1/2 max HP or less. Single use.",
+    "desc": "Restores 1/4 max HP when at 1/2 max HP or less. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 0
+    }
+  },
+  "skarmorite": {
+    "id": "skarmorite",
+    "name": "Skarmorite",
+    "shortDesc": "If held by a Skarmory, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Skarmory, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 6
+    },
+    "megaEvolutions": {
+      "skarmory": "skarmorymega"
+    }
+  },
+  "skyplate": {
+    "id": "skyplate",
+    "name": "Sky Plate",
+    "shortDesc": "Holder's Flying-type attacks have 1.2× power. Judgment is Flying type.",
+    "desc": "Holder's Flying-type attacks have 1.2× power. Judgment is Flying type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 2
+    }
+  },
+  "slowbronite": {
+    "id": "slowbronite",
+    "name": "Slowbronite",
+    "shortDesc": "If held by a Slowbro, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Slowbro, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 12
+    },
+    "megaEvolutions": {
+      "slowbro": "slowbromega"
+    }
+  },
+  "smoothrock": {
+    "id": "smoothrock",
+    "name": "Smooth Rock",
+    "shortDesc": "Holder's use of Sandstorm lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Sandstorm lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 5
+    }
+  },
+  "snowball": {
+    "id": "snowball",
+    "name": "Snowball",
+    "shortDesc": "Raises holder's Attack by 1 if hit by an Ice-type attack. Single use.",
+    "desc": "Raises holder's Attack by 1 if hit by an Ice-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 37,
+      "col": 14
+    }
+  },
+  "softsand": {
+    "id": "softsand",
+    "name": "Soft Sand",
+    "shortDesc": "Holder's Ground-type attacks have 1.2× power.",
+    "desc": "Holder's Ground-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 8
+    }
+  },
+  "souldew": {
+    "id": "souldew",
+    "name": "Soul Dew",
+    "shortDesc": "If held by a Latias/Latios, its Dragon- and Psychic-type moves have 1.2× power.",
+    "desc": "If held by a Latias/Latios, its Dragon- and Psychic-type moves have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 11
+    }
+  },
+  "spelltag": {
+    "id": "spelltag",
+    "name": "Spell Tag",
+    "shortDesc": "Holder's Ghost-type attacks have 1.2× power.",
+    "desc": "Holder's Ghost-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 13
+    }
+  },
+  "splashplate": {
+    "id": "splashplate",
+    "name": "Splash Plate",
+    "shortDesc": "Holder's Water-type attacks have 1.2× power. Judgment is Water type.",
+    "desc": "Holder's Water-type attacks have 1.2× power. Judgment is Water type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 28,
+      "col": 15
+    }
+  },
+  "spookyplate": {
+    "id": "spookyplate",
+    "name": "Spooky Plate",
+    "shortDesc": "Holder's Ghost-type attacks have 1.2× power. Judgment is Ghost type.",
+    "desc": "Holder's Ghost-type attacks have 1.2× power. Judgment is Ghost type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 0
+    }
+  },
+  "sportball": {
+    "id": "sportball",
+    "name": "Sport Ball",
+    "shortDesc": "A special Poke Ball for the Bug-Catching Contest.",
+    "desc": "A special Poke Ball for the Bug-Catching Contest.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 1
+    }
+  },
+  "staraptite": {
+    "id": "staraptite",
+    "name": "Staraptite",
+    "shortDesc": "If held by a Staraptor, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Staraptor, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 31,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "staraptor": "staraptormega"
+    }
+  },
+  "starfberry": {
+    "id": "starfberry",
+    "name": "Starf Berry",
+    "shortDesc": "Raises a random stat by 2 when at 1/4 max HP or less (not acc/eva). Single use.",
+    "desc": "Raises a random stat by 2 when at 1/4 max HP or less (not acc/eva). Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 8
+    }
+  },
+  "starminite": {
+    "id": "starminite",
+    "name": "Starminite",
+    "shortDesc": "If held by a Starmie, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Starmie, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 2
+    },
+    "megaEvolutions": {
+      "starmie": "starmiemega"
+    }
+  },
+  "starsweet": {
+    "id": "starsweet",
+    "name": "Star Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 5
+    }
+  },
+  "steelixite": {
+    "id": "steelixite",
+    "name": "Steelixite",
+    "shortDesc": "If held by a Steelix, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Steelix, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 13
+    },
+    "megaEvolutions": {
+      "steelix": "steelixmega"
+    }
+  },
+  "stickybarb": {
+    "id": "stickybarb",
+    "name": "Sticky Barb",
+    "shortDesc": "Each turn, holder loses 1/8 max HP. An attacker making contact can receive it.",
+    "desc": "Each turn, holder loses 1/8 max HP. An attacker making contact can receive it.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 12
+    }
+  },
+  "stoneplate": {
+    "id": "stoneplate",
+    "name": "Stone Plate",
+    "shortDesc": "Holder's Rock-type attacks have 1.2× power. Judgment is Rock type.",
+    "desc": "Holder's Rock-type attacks have 1.2× power. Judgment is Rock type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 29,
+      "col": 13
+    }
+  },
+  "strawberrysweet": {
+    "id": "strawberrysweet",
+    "name": "Strawberry Sweet",
+    "shortDesc": "Evolves Milcery into Alcremie when held and spun around.",
+    "desc": "Evolves Milcery into Alcremie when held and spun around.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 0
+    }
+  },
+  "sunstone": {
+    "id": "sunstone",
+    "name": "Sun Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Gloom into Bellossom, Sunkern into Sunflora, Cottonee into Whimsicott, Petilil into Lilligant, and Helioptile into Heliolisk when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 30,
+      "col": 0
+    }
+  },
+  "swampertite": {
+    "id": "swampertite",
+    "name": "Swampertite",
+    "shortDesc": "If held by a Swampert, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Swampert, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 4
+    },
+    "megaEvolutions": {
+      "swampert": "swampertmega"
+    }
+  },
+  "sweetapple": {
+    "id": "sweetapple",
+    "name": "Sweet Apple",
+    "shortDesc": "Evolves Applin into Appletun when used.",
+    "desc": "Evolves Applin into Appletun when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 7
+    }
+  },
+  "syrupyapple": {
+    "id": "syrupyapple",
+    "name": "Syrupy Apple",
+    "shortDesc": "Evolves Applin into Dipplin when used.",
+    "desc": "Evolves Applin into Dipplin when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 3
+    }
+  },
+  "tamatoberry": {
+    "id": "tamatoberry",
+    "name": "Tamato Berry",
+    "shortDesc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "desc": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 30,
+      "col": 6
+    }
+  },
+  "tangaberry": {
+    "id": "tangaberry",
+    "name": "Tanga Berry",
+    "shortDesc": "Halves damage taken from a supereffective Bug-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Bug-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 30,
+      "col": 7
+    }
+  },
+  "tartapple": {
+    "id": "tartapple",
+    "name": "Tart Apple",
+    "shortDesc": "Evolves Applin into Flapple when used.",
+    "desc": "Evolves Applin into Flapple when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 8
+    }
+  },
+  "tatsugirinite": {
+    "id": "tatsugirinite",
+    "name": "Tatsugirinite",
+    "shortDesc": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 32,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "tatsugiri": "tatsugiricurlymega",
+      "tatsugiridroopy": "tatsugiridroopymega",
+      "tatsugiristretchy": "tatsugiristretchymega"
+    }
+  },
+  "terrainextender": {
+    "id": "terrainextender",
+    "name": "Terrain Extender",
+    "shortDesc": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5.",
+    "desc": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 41,
+      "col": 6
+    }
+  },
+  "throatspray": {
+    "id": "throatspray",
+    "name": "Throat Spray",
+    "shortDesc": "Raises holder's Special Attack by 1 stage after it uses a sound move. Single use.",
+    "desc": "Raises holder's Special Attack by 1 stage after it uses a sound move. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 9
+    }
+  },
+  "thunderstone": {
+    "id": "thunderstone",
+    "name": "Thunder Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Pikachu into Raichu or Alolan Raichu, Eevee into Jolteon, Eelektrik into Eelektross, and Charjabug into Vikavolt when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 30,
+      "col": 12
+    }
+  },
+  "timerball": {
+    "id": "timerball",
+    "name": "Timer Ball",
+    "shortDesc": "A Poke Ball that becomes better the more turns there are in a battle.",
+    "desc": "A Poke Ball that becomes better the more turns there are in a battle.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 30,
+      "col": 14
+    }
+  },
+  "toxicorb": {
+    "id": "toxicorb",
+    "name": "Toxic Orb",
+    "shortDesc": "At the end of every turn, this item attempts to badly poison the holder.",
+    "desc": "At the end of every turn, this item attempts to badly poison the holder.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 3
+    }
+  },
+  "toxicplate": {
+    "id": "toxicplate",
+    "name": "Toxic Plate",
+    "shortDesc": "Holder's Poison-type attacks have 1.2× power. Judgment is Poison type.",
+    "desc": "Holder's Poison-type attacks have 1.2× power. Judgment is Poison type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 4
+    }
+  },
+  "twistedspoon": {
+    "id": "twistedspoon",
+    "name": "Twisted Spoon",
+    "shortDesc": "Holder's Psychic-type attacks have 1.2× power.",
+    "desc": "Holder's Psychic-type attacks have 1.2× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 8
+    }
+  },
+  "tyranitarite": {
+    "id": "tyranitarite",
+    "name": "Tyranitarite",
+    "shortDesc": "If held by a Tyranitar, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Tyranitar, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 37,
+      "col": 15
+    },
+    "megaEvolutions": {
+      "tyranitar": "tyranitarmega"
+    }
+  },
+  "ultraball": {
+    "id": "ultraball",
+    "name": "Ultra Ball",
+    "shortDesc": "An ultra-performance Ball that provides a higher catch rate than a Great Ball.",
+    "desc": "An ultra-performance Ball that provides a higher catch rate than a Great Ball.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 9
+    }
+  },
+  "unremarkableteacup": {
+    "id": "unremarkableteacup",
+    "name": "Unremarkable Teacup",
+    "shortDesc": "Evolves Poltchageist into Sinistcha when used.",
+    "desc": "Evolves Poltchageist into Sinistcha when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 4
+    }
+  },
+  "upgrade": {
+    "id": "upgrade",
+    "name": "Up-Grade",
+    "shortDesc": "Evolves Porygon into Porygon2 when traded.",
+    "desc": "Evolves Porygon into Porygon2 when traded.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 11
+    }
+  },
+  "utilityumbrella": {
+    "id": "utilityumbrella",
+    "name": "Utility Umbrella",
+    "shortDesc": "The holder ignores rain- and sun-based effects.",
+    "desc": "The holder ignores rain- and sun-based effects, including those of its Ability unless it is Orichalcum Pulse or Protosynthesis. Damage and accuracy calculations from attacks used by the holder are affected by rain and sun, but not attacks used against the holder.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 44,
+      "col": 14
+    }
+  },
+  "venusaurite": {
+    "id": "venusaurite",
+    "name": "Venusaurite",
+    "shortDesc": "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 38,
+      "col": 0
+    },
+    "megaEvolutions": {
+      "venusaur": "venusaurmega"
+    }
+  },
+  "victreebelite": {
+    "id": "victreebelite",
+    "name": "Victreebelite",
+    "shortDesc": "If held by a Victreebel, this item allows it to Mega Evolve in battle.",
+    "desc": "If held by a Victreebel, this item allows it to Mega Evolve in battle.",
+    "isMegaStone": true,
+    "icon": {
+      "row": 34,
+      "col": 1
+    },
+    "megaEvolutions": {
+      "victreebel": "victreebelmega"
+    }
+  },
+  "wacanberry": {
+    "id": "wacanberry",
+    "name": "Wacan Berry",
+    "shortDesc": "Halves damage taken from a supereffective Electric-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Electric-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 32,
+      "col": 14
+    }
+  },
+  "waterstone": {
+    "id": "waterstone",
+    "name": "Water Stone",
+    "shortDesc": "Evolves certain species of Pokemon when used.",
+    "desc": "Evolves Poliwhirl into Poliwrath, Shellder into Cloyster, Staryu into Starmie, Eevee into Vaporeon, Lombre into Ludicolo, and Panpour into Simipour when used.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 33,
+      "col": 1
+    }
+  },
+  "weaknesspolicy": {
+    "id": "weaknesspolicy",
+    "name": "Weakness Policy",
+    "shortDesc": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use.",
+    "desc": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 38,
+      "col": 1
+    }
+  },
+  "wellspringmask": {
+    "id": "wellspringmask",
+    "name": "Wellspring Mask",
+    "shortDesc": "Ogerpon-Wellspring: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "desc": "Ogerpon-Wellspring: 1.2× power attacks; Terastallize to gain Embody Aspect.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 47,
+      "col": 7
+    }
+  },
+  "whiteherb": {
+    "id": "whiteherb",
+    "name": "White Herb",
+    "shortDesc": "Restores all lowered stat stages to 0 when one is less than 0. Single use.",
+    "desc": "Restores all lowered stat stages to 0 when one is less than 0. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 33,
+      "col": 7
+    }
+  },
+  "widelens": {
+    "id": "widelens",
+    "name": "Wide Lens",
+    "shortDesc": "The accuracy of attacks by the holder is 1.1×.",
+    "desc": "The accuracy of attacks by the holder is 1.1×.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 33,
+      "col": 9
+    }
+  },
+  "wikiberry": {
+    "id": "wikiberry",
+    "name": "Wiki Berry",
+    "shortDesc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpA Nature. Single use.",
+    "desc": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpA Nature. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 33,
+      "col": 10
+    }
+  },
+  "wiseglasses": {
+    "id": "wiseglasses",
+    "name": "Wise Glasses",
+    "shortDesc": "Holder's special attacks have 1.1× power.",
+    "desc": "Holder's special attacks have 1.1× power.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 33,
+      "col": 11
+    }
+  },
+  "yacheberry": {
+    "id": "yacheberry",
+    "name": "Yache Berry",
+    "shortDesc": "Halves damage taken from a supereffective Ice-type attack. Single use.",
+    "desc": "Halves damage taken from a supereffective Ice-type attack. Single use.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 35,
+      "col": 7
+    }
+  },
+  "zapplate": {
+    "id": "zapplate",
+    "name": "Zap Plate",
+    "shortDesc": "Holder's Electric-type attacks have 1.2× power. Judgment is Electric type.",
+    "desc": "Holder's Electric-type attacks have 1.2× power. Judgment is Electric type.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 35,
+      "col": 12
+    }
+  },
+  "zoomlens": {
+    "id": "zoomlens",
+    "name": "Zoom Lens",
+    "shortDesc": "The accuracy of attacks by the holder is 1.2× if it moves after its target.",
+    "desc": "The accuracy of attacks by the holder is 1.2× if it moves after its target.",
+    "isMegaStone": false,
+    "icon": {
+      "row": 35,
+      "col": 14
+    }
+  }
+}

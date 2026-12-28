@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "downloadedAt": "2026-12-28T13:26:55.167984+00:00",
+  "source": {
+    "mode": "mobile-packs",
+    "capturedOn": "2026-12-27",
+    "manifestGeneratedAt": 1798398506,
+    "formatsUpdated": {
+      "doubles": "December 27, 2026 at 14:06 UTC",
+      "singles": "December 27, 2026 at 14:06 UTC"
+    },
+    "attribution": "MunchStats (Pokemon Champions in-game Battle Data & Showdown data), otterlyclueless/pokemon-champions-data y PokeAPI/sprites"
+  },
+  "mechanics": {
+    "level": 50,
+    "spTotalMax": 66,
+    "spStatMax": 32,
+    "ivsFixed": 31,
+    "megaEnabled": true,
+    "teraEnabled": false
+  },
+  "lastRefreshDiff": {
+    "added": [],
+    "removed": []
+  },
+  "formats": [
+    "doubles",
+    "singles"
+  ],
+  "counts": {
+    "doublesSpecies": 288,
+    "singlesSpecies": 288,
+    "pokedexEntries": 376,
+    "megaForms": 88,
+    "moves": 695,
+    "abilities": 317,
+    "items": 335,
+    "natures": 25,
+    "learnsets": 288
+  },
+  "assets": {
+    "pokemonSheet": {
+      "path": "assets/sheets/pokemonicons-sheet.png",
+      "tileWidth": 40,
+      "tileHeight": 30,
+      "columns": 12
+    },
+    "itemSheet": {
+      "path": "assets/sheets/itemicons-sheet.png",
+      "tileWidth": 24,
+      "tileHeight": 24,
+      "columns": 16
+    },
+    "typeIconsPath": "assets/types",
+    "typeIconsCount": 18,
+    "pokemonSpriteFormat": "webp",
+    "pokemonSpriteSize": 256,
+    "pokemonSpritesCount": 376,
+    "totalBytes": 5848389,
+    "missingSprites": []
+  }
+}
