@@ -46,6 +46,7 @@ export interface DamageResult {
   ohkoChance: number;
   twoHkoChance: number;
   tier: 'immune' | 'ohko' | 'ohko-roll' | '2hko' | '2hko-roll' | '3hko+';
+  sashTriggered?: boolean;
 }
 
 export interface OffenseBenchmark {
@@ -404,7 +405,13 @@ const VARIABLE_MULTI_HIT = new Set([
   'barrage',
 ]);
 
-export function isGrounded(types: string[], abilityId: string | null): boolean {
+export function isGrounded(
+  types: string[],
+  abilityId: string | null,
+  itemId?: string | null
+): boolean {
+  if (itemId === 'ironball') return true;
+  if (itemId === 'airballoon') return false;
   return (
     !types.includes('Flying') &&
     abilityId !== 'levitate' &&
@@ -486,14 +493,18 @@ export function getTypeEffectiveness(
   defenderAbilityId: string | null,
   typeChart: TypeChartData,
   attackerAbilityId?: string | null,
-  moveId?: string
+  moveId?: string,
+  defenderItemId?: string | null
 ): number {
+  if (moveType === 'Ground' && defenderItemId === 'airballoon') {
+    return 0;
+  }
   if (defenderAbilityId) {
     if (
       moveType === 'Ground' &&
-      (defenderAbilityId === 'levitate' ||
-        defenderAbilityId === 'eartheater' ||
-        defenderAbilityId === 'eelevate')
+      (defenderAbilityId === 'eartheater' ||
+        ((defenderAbilityId === 'levitate' || defenderAbilityId === 'eelevate') &&
+          defenderItemId !== 'ironball'))
     ) {
       return 0;
     }
@@ -529,6 +540,9 @@ export function getTypeEffectiveness(
       mult *= 2;
       continue;
     }
+    if (moveType === 'Ground' && defType === 'Flying' && defenderItemId === 'ironball') {
+      continue;
+    }
     if (
       defType === 'Ghost' &&
       attackerAbilityId === 'scrappy' &&
@@ -554,6 +568,7 @@ function applyStage(stat: number, stage: StatStage): number {
 
 export interface CalculateDamageParams {
   move: MoveEntry;
+  attackerPokemonId?: string;
   attackerTypes: string[];
   attackerStats: { atk: number; def: number; spa: number };
   attackerItemId: string | null;
@@ -570,6 +585,7 @@ export interface CalculateDamageParams {
 
 export function calculateDamage({
   move,
+  attackerPokemonId,
   attackerTypes,
   attackerStats,
   attackerItemId,
@@ -593,6 +609,7 @@ export function calculateDamage({
     ohkoChance: 0,
     twoHkoChance: 0,
     tier: 'immune',
+    sashTriggered: false,
   };
 
   if (move.category === 'Status' || (move.basePower <= 0 && move.id !== 'foulplay')) {
@@ -604,8 +621,16 @@ export function calculateDamage({
     return zero;
   }
 
-  const attackerGrounded = isGrounded(attackerTypes, attackerAbilityId);
-  const defenderGrounded = isGrounded(defenderTypes, defenderAbilityId);
+  const attackerGrounded = isGrounded(attackerTypes, attackerAbilityId, attackerItemId);
+  const defenderGrounded = isGrounded(defenderTypes, defenderAbilityId, defenderItemId);
+
+  const attackerIsBurned = conditions.attackerBurned || attackerItemId === 'flameorb';
+  const attackerIsPoisoned = attackerItemId === 'toxicorb';
+  const attackerIsStatused = attackerIsBurned || attackerIsPoisoned;
+  const defenderIsStatused =
+    Boolean(conditions.defenderBurned) ||
+    defenderItemId === 'flameorb' ||
+    defenderItemId === 'toxicorb';
 
   // Type-changing moves & abilities (Weather Ball, Terrain Pulse, -ate, Dragonize, Liquid Voice)
   const { type: moveType, ateBoost } = resolveEffectiveMoveType(
@@ -630,7 +655,8 @@ export function calculateDamage({
     defenderAbilityId,
     typeChart,
     attackerAbilityId,
-    move.id
+    move.id,
+    defenderItemId
   );
   if (effectiveness === 0) {
     return zero;
@@ -672,6 +698,10 @@ export function calculateDamage({
     atkStat = applyStage(atkStat, effAtkStage);
   }
 
+  if (attackerItemId === 'lightball' && attackerPokemonId?.startsWith('pikachu')) {
+    atkStat *= 2;
+  }
+
   if (isPhysical) {
     if (attackerAbilityId === 'slowstart') atkStat = Math.floor(atkStat / 2);
     if (attackerItemId === 'choiceband') atkStat = Math.floor((atkStat * 3) / 2);
@@ -679,7 +709,7 @@ export function calculateDamage({
       atkStat *= 2;
     }
     if (attackerAbilityId === 'hustle') atkStat = Math.floor((atkStat * 3) / 2);
-    if (attackerAbilityId === 'guts' && conditions.attackerBurned) {
+    if (attackerAbilityId === 'guts' && attackerIsStatused) {
       atkStat = Math.floor((atkStat * 3) / 2);
     }
   } else {
@@ -698,9 +728,18 @@ export function calculateDamage({
     atkStat = Math.floor(atkStat / 2);
   }
 
-  // Defense stat selection
+  // Defense stat selection (including Terrain Seeds +1 stage)
   let defStat = usesDefAsDefense ? defenderStats.def : defenderStats.spd;
-  const rawDefStage: StatStage = conditions.defenderStage ?? 0;
+  const seedBonus =
+    (usesDefAsDefense &&
+      ((defenderItemId === 'grassyseed' && conditions.terrain === 'grassy') ||
+        (defenderItemId === 'electricseed' && conditions.terrain === 'electric'))) ||
+    (!usesDefAsDefense &&
+      defenderItemId === 'psychicseed' &&
+      conditions.terrain === 'psychic')
+      ? 1
+      : 0;
+  const rawDefStage = Math.min(6, (conditions.defenderStage ?? 0) + seedBonus) as StatStage;
   const effDefStage: StatStage =
     attackerAbilityId === 'unaware' || IGNORE_DEF_STAGE_MOVES.has(move.id)
       ? 0
@@ -714,7 +753,7 @@ export function calculateDamage({
   if (
     usesDefAsDefense &&
     defenderAbilityId === 'marvelscale' &&
-    conditions.defenderBurned
+    defenderIsStatused
   ) {
     defStat = Math.floor((defStat * 3) / 2);
   }
@@ -766,7 +805,10 @@ export function calculateDamage({
     ) {
       bp = pokeRound(bp * 0.5);
     }
-    if (move.id === 'facade' && conditions.attackerBurned) bp *= 2;
+    if (move.id === 'facade' && attackerIsStatused) bp *= 2;
+    if (isPhysical && attackerAbilityId === 'toxicboost' && attackerIsPoisoned) {
+      bp = pokeRound(bp * 1.5);
+    }
     if (ateBoost) bp = pokeRound(bp * 1.2);
     if (attackerAbilityId === 'technician' && bp <= 60) bp = pokeRound(bp * 1.5);
     if (
@@ -862,7 +904,7 @@ export function calculateDamage({
 
   const isBurnedHalved =
     isPhysical &&
-    conditions.attackerBurned &&
+    attackerIsBurned &&
     attackerAbilityId !== 'guts' &&
     move.id !== 'facade';
 
@@ -933,18 +975,21 @@ export function calculateDamage({
   };
 
   let rolls: number[];
+  let totalHits = 1;
   if (move.id === 'tripleaxel') {
+    totalHits = 3;
     const h1 = computeSingleHitRolls(20);
     const h2 = computeSingleHitRolls(40);
     const h3 = computeSingleHitRolls(60);
     rolls = h1.map((v, idx) => v + h2[idx] + h3[idx]);
   } else if (move.id === 'triplekick') {
+    totalHits = 3;
     const h1 = computeSingleHitRolls(10);
     const h2 = computeSingleHitRolls(20);
     const h3 = computeSingleHitRolls(30);
     rolls = h1.map((v, idx) => v + h2[idx] + h3[idx]);
   } else {
-    const hitCount =
+    totalHits =
       move.id === 'dragondarts'
         ? conditions.format === 'singles'
           ? 2
@@ -958,7 +1003,7 @@ export function calculateDamage({
               : 3
             : 1);
     const singleRolls = computeSingleHitRolls(move.basePower);
-    rolls = hitCount > 1 ? singleRolls.map((v) => v * hitCount) : singleRolls;
+    rolls = totalHits > 1 ? singleRolls.map((v) => v * totalHits) : singleRolls;
   }
 
   const minDmg = rolls[0];
@@ -967,16 +1012,35 @@ export function calculateDamage({
   const minPct = (minDmg / hp) * 100;
   const maxPct = (maxDmg / hp) * 100;
 
+  const sashTriggered =
+    defenderItemId === 'focussash' && totalHits === 1 && maxDmg >= hp;
+
   let ohkoRolls = 0;
-  for (const d of rolls) {
-    if (d >= hp) ohkoRolls++;
+  if (!sashTriggered) {
+    for (const d of rolls) {
+      if (d >= hp) ohkoRolls++;
+    }
   }
   const ohkoChance = (ohkoRolls / 16) * 100;
 
   let twoHkoPairs = 0;
+  const sitrusThreshold = Math.floor(hp / 2);
+  const sitrusHeal = Math.floor(hp / 4);
   for (const d1 of rolls) {
     for (const d2 of rolls) {
-      if (d1 + d2 >= hp) twoHkoPairs++;
+      if (sashTriggered && d1 >= hp) {
+        // Survives hit 1 at 1 HP; hit 2 finishes the KO
+        twoHkoPairs++;
+      } else if (d1 >= hp) {
+        twoHkoPairs++;
+      } else if (
+        defenderItemId === 'sitrusberry' &&
+        hp - d1 <= sitrusThreshold
+      ) {
+        if (d1 + d2 >= hp + sitrusHeal) twoHkoPairs++;
+      } else if (d1 + d2 >= hp) {
+        twoHkoPairs++;
+      }
     }
   }
   const twoHkoChance = (twoHkoPairs / 256) * 100;
@@ -998,6 +1062,7 @@ export function calculateDamage({
     ohkoChance,
     twoHkoChance,
     tier,
+    sashTriggered,
   };
 }
 
@@ -1083,7 +1148,14 @@ function resolveDefenderVariants(
     const defItem = usage.items.find(
       (i) =>
         i.usage >= 15 &&
-        (i.id === 'assaultvest' || i.id === 'eviolite' || i.id in RESIST_BERRIES)
+        (i.id === 'assaultvest' ||
+          i.id === 'eviolite' ||
+          i.id === 'airballoon' ||
+          i.id === 'grassyseed' ||
+          i.id === 'electricseed' ||
+          i.id === 'psychicseed' ||
+          i.id === 'sitrusberry' ||
+          i.id in RESIST_BERRIES)
     );
     if (defItem) {
       itemId = defItem.id;
@@ -1254,6 +1326,7 @@ export function analyzeOffense({
         for (let sp = 0; sp <= SP_STAT_MAX; sp++) {
           const res = calculateDamage({
             move,
+            attackerPokemonId: myPokemonId,
             attackerTypes: myEffectiveDex.types,
             attackerStats: attackerStatsBySp[sp],
             attackerItemId: myItemId,
@@ -1388,6 +1461,7 @@ export function analyzeOffense({
       for (const rt of resolvedTargets) {
         const res = calculateDamage({
           move,
+          attackerPokemonId: myPokemonId,
           attackerTypes: myEffectiveDex.types,
           attackerStats: candStats,
           attackerItemId: myItemId,
@@ -1521,6 +1595,9 @@ function resolveAttackerOffenseVariants(
           (statKey === 'spd' && (i.id === 'choicespecs' || i.id === 'wiseglasses')) ||
           i.id === 'lifeorb' ||
           i.id === 'expertbelt' ||
+          i.id === 'lightball' ||
+          i.id === 'flameorb' ||
+          i.id === 'toxicorb' ||
           i.id in TYPE_BOOST_ITEMS)
     );
     if (offItem) {
@@ -1754,6 +1831,7 @@ export function analyzeDefense({
         for (const cm of candidateMoves) {
           const res = calculateDamage({
             move: cm.move,
+            attackerPokemonId: r.id,
             attackerTypes: a.dex.types,
             attackerStats: atkInfo.stats,
             attackerItemId: atkInfo.itemId,
@@ -1810,6 +1888,7 @@ export function analyzeDefense({
         for (let sp = 0; sp <= SP_STAT_MAX; sp++) {
           const res = calculateDamage({
             move: bestMove.move,
+            attackerPokemonId: r.id,
             attackerTypes: a.dex.types,
             attackerStats: atkInfo.stats,
             attackerItemId: atkInfo.itemId,

@@ -134,7 +134,10 @@ export function computeEffectiveSpeedForCalc(
   if (effectiveAbilityId === 'slowstart') {
     spe = Math.floor(spe / 2);
   }
-  if (effectiveAbilityId === 'quickfeet' && side.burned) {
+  if (
+    effectiveAbilityId === 'quickfeet' &&
+    (side.burned || side.itemId === 'flameorb' || side.itemId === 'toxicorb')
+  ) {
     spe = Math.floor((spe * 3) / 2);
   }
   if (
@@ -151,11 +154,18 @@ export function computeEffectiveSpeedForCalc(
   return applySpeedModifiers(spe, {
     scarf: side.itemId === 'choicescarf',
     tailwind: side.tailwind,
+    ironBall: side.itemId === 'ironball',
   });
 }
 
 export function formatKoSummary(result: DamageResult, defenderHp: number): string {
   if (result.tier === 'immune') return 'Sin efecto (Inmune)';
+  if (result.sashTriggered) {
+    if (result.minDmg >= defenderHp) return '2HKO (Focus Sash)';
+    return result.twoHkoChance >= 100
+      ? '2HKO garantizado (Focus Sash)'
+      : `${result.twoHkoChance.toFixed(1)}% 2HKO (Focus Sash)`;
+  }
   if (result.ohkoChance >= 100) return 'OHKO garantizado';
   if (result.ohkoChance > 0) {
     return `${result.ohkoChance.toFixed(1)}% prob. de OHKO`;
@@ -237,7 +247,7 @@ export function evaluateSideMoves(
       ? `${defNature.name} `
       : '';
 
-  const attackerGrounded = isGrounded(atkDex.types, atkAbilityId);
+  const attackerGrounded = isGrounded(atkDex.types, atkAbilityId, attacker.itemId);
   const attackerPositiveStageSum =
     Math.max(0, attacker.stages.atk) +
     Math.max(0, attacker.stages.def) +
@@ -283,6 +293,7 @@ export function evaluateSideMoves(
 
     const damage = calculateDamage({
       move,
+      attackerPokemonId: attacker.pokemonId,
       attackerTypes: atkDex.types,
       attackerStats: atkStats,
       attackerItemId: attacker.itemId,

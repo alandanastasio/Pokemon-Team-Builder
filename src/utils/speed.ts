@@ -15,6 +15,7 @@ export type OpponentSpeedMode = 'max' | 'neutral32' | 'meta';
 export interface SpeedModifiers {
   scarf: boolean;
   tailwind: boolean;
+  ironBall?: boolean;
 }
 
 export interface SpeedBenchmark {
@@ -81,16 +82,20 @@ export function calculateRawSpeed(
 }
 
 export function applySpeedModifiers(rawSpe: number, mods: SpeedModifiers): number {
-  if (mods.scarf && mods.tailwind) {
+  let spe = rawSpe;
+  if (mods.scarf && mods.tailwind && !mods.ironBall) {
     return rawSpe * 3;
   }
-  if (mods.tailwind) {
-    return rawSpe * 2;
-  }
   if (mods.scarf) {
-    return Math.floor((rawSpe * 3) / 2);
+    spe = Math.floor((spe * 3) / 2);
   }
-  return rawSpe;
+  if (mods.ironBall) {
+    spe = Math.floor(spe / 2);
+  }
+  if (mods.tailwind) {
+    spe *= 2;
+  }
+  return spe;
 }
 
 function getMinSpForTarget(myEffBySp: number[], targetEffSpe: number): number | null {

@@ -73,6 +73,7 @@ export function SpeedDetailsPanel({
   );
   const nature = member.natureId ? reference.natures[member.natureId] : null;
   const hasEquippedScarf = member.itemId === 'choicescarf';
+  const hasIronBall = member.itemId === 'ironball';
   const myScarf = myScarfOverride ?? hasEquippedScarf;
   const scarfIsSimulated = myScarfOverride !== null && myScarfOverride !== hasEquippedScarf;
 
@@ -89,7 +90,7 @@ export function SpeedDetailsPanel({
         myPokemonId: member.pokemonId,
         myEffectiveBaseSpe: baseSpe,
         myNature: nature,
-        myMods: { scarf: myScarf, tailwind: myTailwind },
+        myMods: { scarf: myScarf, tailwind: myTailwind, ironBall: hasIronBall },
         reference,
         formatData,
         mode: oppMode,
@@ -103,6 +104,7 @@ export function SpeedDetailsPanel({
       nature,
       myScarf,
       myTailwind,
+      hasIronBall,
       reference,
       formatData,
       oppMode,
@@ -128,7 +130,7 @@ export function SpeedDetailsPanel({
       myEffectiveBaseSpe: baseSpe,
       currentSpSpe: member.sp.spe,
       currentNature: nature,
-      myMods: { scarf: myScarf, tailwind: myTailwind },
+      myMods: { scarf: myScarf, tailwind: myTailwind, ironBall: hasIronBall },
       candidates: myNatureCandidates,
       benchmarks,
     });
@@ -157,6 +159,7 @@ export function SpeedDetailsPanel({
     nature,
     myScarf,
     myTailwind,
+    hasIronBall,
     benchmarks,
   ]);
 
@@ -199,6 +202,7 @@ export function SpeedDetailsPanel({
   const renderModifierBreakdown = () => {
     const parts: string[] = [];
     if (myScarf) parts.push('Scarf ×1.5');
+    if (hasIronBall) parts.push('Iron Ball ×0.5');
     if (myTailwind) parts.push('Tailwind ×2');
     if (parts.length === 0) return `Base ${baseSpe} · ${natureLabel}`;
     return `Base ${baseSpe} · ${rawSpe} (${parts.join(' + ')})`;

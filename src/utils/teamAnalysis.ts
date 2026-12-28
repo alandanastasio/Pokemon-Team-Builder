@@ -146,13 +146,17 @@ function getEffectiveDefensiveMultiplier(
   attackType: string,
   memberTypes: string[],
   abilityId: string | null,
-  reference: ChampionsReferenceData
+  reference: ChampionsReferenceData,
+  itemId: string | null = null
 ): number {
   let mult = getTypeEffectiveness(
     attackType,
     memberTypes,
     abilityId,
-    reference.typeChart
+    reference.typeChart,
+    undefined,
+    undefined,
+    itemId
   );
   if (mult > 0 && abilityId === 'thickfat' && (attackType === 'Fire' || attackType === 'Ice')) {
     mult *= 0.5;
@@ -208,6 +212,7 @@ export function analyzeTeam(
     const effectiveSpe = applySpeedModifiers(stats.spe, {
       scarf: hasScarf,
       tailwind: false,
+      ironBall: m.itemId === 'ironball',
     });
 
     if (isMegaActive) megaCount++;
@@ -285,7 +290,7 @@ export function analyzeTeam(
   // Defensive matrix (18 types)
   const defensiveRows: DefensiveTypeRow[] = reference.typeChart.types.map((attackType) => {
     const multipliers = members.map((mem) =>
-      getEffectiveDefensiveMultiplier(attackType, mem.types, mem.abilityId, reference)
+      getEffectiveDefensiveMultiplier(attackType, mem.types, mem.abilityId, reference, mem.itemId)
     );
     let weakCount = 0;
     let quadWeakCount = 0;
