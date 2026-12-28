@@ -6,7 +6,7 @@ import type {
   StatBlock,
 } from '../types/champions';
 import type { Team } from '../types/team';
-import { getTypeEffectiveness } from './damage';
+import { getTypeEffectiveness, resolveEffectiveMoveType } from './damage';
 import {
   calculateLevel50Stats,
   getEffectiveForm,
@@ -96,13 +96,6 @@ export interface TeamAnalysisResult {
   metaUncovered: UncoveredThreat[];
 }
 
-const ATE_ABILITIES: Record<string, string> = {
-  pixilate: 'Fairy',
-  aerilate: 'Flying',
-  refrigerate: 'Ice',
-  galvanize: 'Electric',
-};
-
 const PROTECT_MOVES = new Set([
   'protect',
   'detect',
@@ -162,6 +155,12 @@ function getEffectiveDefensiveMultiplier(
     reference.typeChart
   );
   if (mult > 0 && abilityId === 'thickfat' && (attackType === 'Fire' || attackType === 'Ice')) {
+    mult *= 0.5;
+  }
+  if (mult > 0 && abilityId === 'waterbubble' && attackType === 'Fire') {
+    mult *= 0.5;
+  }
+  if (mult > 0 && abilityId === 'purifyingsalt' && attackType === 'Ghost') {
     mult *= 0.5;
   }
   if (mult > 0 && abilityId === 'dryskin' && attackType === 'Fire') {
@@ -242,10 +241,7 @@ export function analyzeTeam(
       if (FIELD_MOVES.has(mv.id)) hasField = true;
 
       if (mv.category !== 'Status' && mv.basePower > 0) {
-        const effType =
-          mv.type === 'Normal' && abilityId && abilityId in ATE_ABILITIES
-            ? ATE_ABILITIES[abilityId]
-            : mv.type;
+        const effType = resolveEffectiveMoveType(mv, abilityId).type;
         damagingMoves.push({ move: mv, effectiveType: effType });
         if (mv.category === 'Physical') physCount++;
         else if (mv.category === 'Special') specCount++;
@@ -334,7 +330,15 @@ export function analyzeTeam(
     for (const mem of members) {
       const seMoves = mem.damagingMoves
         .filter(
-          (dm) => getTypeEffectiveness(dm.effectiveType, [defendType], null, reference.typeChart) > 1
+          (dm) =>
+            getTypeEffectiveness(
+              dm.effectiveType,
+              [defendType],
+              null,
+              reference.typeChart,
+              undefined,
+              dm.move.id
+            ) > 1
         )
         .map((dm) => dm.move.name);
       if (seMoves.length > 0) {
@@ -387,7 +391,14 @@ export function analyzeTeam(
         const isCovered = members.some((mem) =>
           mem.damagingMoves.some(
             (dm) =>
-              getTypeEffectiveness(dm.effectiveType, f.dex.types, abilityId, reference.typeChart) > 1
+              getTypeEffectiveness(
+                dm.effectiveType,
+                f.dex.types,
+                abilityId,
+                reference.typeChart,
+                undefined,
+                dm.move.id
+              ) > 1
           )
         );
         if (!isCovered) {

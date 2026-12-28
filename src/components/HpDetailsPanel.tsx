@@ -9,6 +9,7 @@ import {
   getEffectiveForm,
   SP_STAT_MAX,
   SP_TOTAL_MAX,
+  toId,
   totalSp,
 } from '../utils/pokemon';
 import {
@@ -38,11 +39,15 @@ export function HpDetailsPanel({
 }: HpDetailsPanelProps) {
   const [bulkMode, setBulkMode] = useState<BulkMode>('mixed');
 
-  const { effective } = getEffectiveForm(
+  const { effective, isMegaActive } = getEffectiveForm(
     reference.pokedex,
     member.pokemonId,
     member.itemId
   );
+  const effectiveAbilityId =
+    isMegaActive && effective?.abilities['0']
+      ? toId(effective.abilities['0'])
+      : member.abilityId;
   const nature = member.natureId ? reference.natures[member.natureId] : null;
   const baseStats = effective?.baseStats ?? {
     hp: 0,
@@ -63,10 +68,10 @@ export function HpDetailsPanel({
         baseHp: baseStats.hp,
         currentSpHp: member.sp.hp,
         itemId: member.itemId,
-        abilityId: member.abilityId,
+        abilityId: effectiveAbilityId,
         moves: member.moves,
       }),
-    [baseStats.hp, member.sp.hp, member.itemId, member.abilityId, member.moves]
+    [baseStats.hp, member.sp.hp, member.itemId, effectiveAbilityId, member.moves]
   );
 
   const bulk = useMemo(

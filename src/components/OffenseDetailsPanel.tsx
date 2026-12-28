@@ -28,7 +28,9 @@ import { TypeIcon } from './TypeBadge';
 import {
   analyzeOffense,
   inferDefaultField,
+  isGrounded,
   isSpreadMove,
+  resolveEffectiveMoveType,
   TYPE_BOOST_ITEMS,
   type DefenderBulkMode,
   type OffenseBenchmark,
@@ -143,11 +145,18 @@ export function OffenseDetailsPanel({
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const selectedMove = selectedMoveId ? reference.moves[selectedMoveId] : undefined;
+  const attackerGrounded = isGrounded(effective?.types ?? [], effectiveAbilityId);
 
   useEffect(() => {
     if (!selectedMove) return;
-    setIsSpread(format === 'doubles' && isSpreadMove(selectedMove));
-  }, [selectedMove?.id, format]);
+    setIsSpread(
+      format === 'doubles' &&
+        (isSpreadMove(selectedMove) ||
+          (selectedMove.id === 'expandingforce' &&
+            attackerGrounded &&
+            terrain === 'psychic'))
+    );
+  }, [selectedMove?.id, format, attackerGrounded, terrain]);
 
   const usedSp = totalSp(member.sp);
   const remainingSp = SP_TOTAL_MAX - usedSp;
@@ -523,19 +532,26 @@ export function OffenseDetailsPanel({
           <div className="flex flex-wrap items-center gap-2">
             {equippedMoves.map((mv) => {
               const active = mv.id === selectedMoveId;
+              const effType = resolveEffectiveMoveType(
+                mv,
+                effectiveAbilityId,
+                weather,
+                terrain,
+                attackerGrounded
+              ).type;
               return (
                 <button
                   key={mv.id}
                   type="button"
                   onClick={() => setSelectedMoveId(mv.id)}
-                  style={{ borderColor: getTypeHex(mv.type) }}
+                  style={{ borderColor: getTypeHex(effType) }}
                   className={`inline-flex items-center gap-2 rounded-xl border-2 px-3 py-1.5 text-xs font-medium transition-all ${
                     active
                       ? 'bg-white/[0.12] text-white shadow-sm'
                       : 'bg-[#090B10] text-slate-300 opacity-75 hover:opacity-100'
                   }`}
                 >
-                  <TypeIcon type={mv.type} className="h-4 w-4" />
+                  <TypeIcon type={effType} className="h-4 w-4" />
                   <span>{mv.name}</span>
                   <span className="text-[10px] tabular-nums text-slate-400">
                     {mv.basePower} BP

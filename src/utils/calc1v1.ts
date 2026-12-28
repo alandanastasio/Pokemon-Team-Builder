@@ -8,6 +8,7 @@ import type {
 import type { TeamMember } from '../types/team';
 import {
   calculateDamage,
+  isGrounded,
   isSpreadMove,
   resolveEffectiveMoveType,
   type DamageResult,
@@ -130,6 +131,12 @@ export function computeEffectiveSpeedForCalc(
     isMegaActive && effective.abilities['0']
       ? toId(effective.abilities['0'])
       : side.abilityId;
+  if (effectiveAbilityId === 'slowstart') {
+    spe = Math.floor(spe / 2);
+  }
+  if (effectiveAbilityId === 'quickfeet' && side.burned) {
+    spe = Math.floor((spe * 3) / 2);
+  }
   if (
     field &&
     ((effectiveAbilityId === 'swiftswim' && field.weather === 'rain') ||
@@ -230,13 +237,26 @@ export function evaluateSideMoves(
       ? `${defNature.name} `
       : '';
 
+  const attackerGrounded = isGrounded(atkDex.types, atkAbilityId);
+  const attackerPositiveStageSum =
+    Math.max(0, attacker.stages.atk) +
+    Math.max(0, attacker.stages.def) +
+    Math.max(0, attacker.stages.spa) +
+    Math.max(0, attacker.stages.spd) +
+    Math.max(0, attacker.stages.spe);
+  const defenderIsMegaStone = Boolean(
+    defender.itemId && reference.items[defender.itemId]?.isMegaStone
+  );
+
   return attacker.moves.map((moveId, slotIndex) => {
     const move = moveId ? reference.moves[moveId] ?? null : null;
-    if (!move || move.category === 'Status' || move.basePower <= 0) {
+    if (!move || move.category === 'Status' || (move.basePower <= 0 && move.id !== 'foulplay')) {
       return {
         slotIndex,
         move,
-        effectiveType: move ? resolveEffectiveMoveType(move, atkAbilityId).type : null,
+        effectiveType: move
+          ? resolveEffectiveMoveType(move, atkAbilityId, field.weather, field.terrain, attackerGrounded).type
+          : null,
         damage: null,
         koText: move ? 'Estado' : '—',
         sentence: move
@@ -258,6 +278,8 @@ export function evaluateSideMoves(
       ? defender.stages.def
       : defender.stages.spd;
     const defenderScreen = usesDef ? defender.reflect : defender.lightScreen;
+    const isExpandingForceSpread =
+      move.id === 'expandingforce' && attackerGrounded && field.terrain === 'psychic';
 
     const damage = calculateDamage({
       move,
@@ -267,7 +289,9 @@ export function evaluateSideMoves(
       attackerAbilityId: atkAbilityId,
       defenderTypes: defDex.types,
       defenderStats: defStats,
+      defenderAtkStat: defStats.atk,
       defenderItemId: defender.itemId,
+      defenderIsMegaStone,
       defenderAbilityId: defAbilityId,
       conditions: {
         format,
@@ -275,10 +299,15 @@ export function evaluateSideMoves(
         terrain: field.terrain,
         attackerStage,
         defenderStage,
+        defenderAtkStage: defender.stages.atk,
+        attackerPositiveStageSum,
         isSpread:
-          field.doublesSpread && format === 'doubles' && isSpreadMove(move),
+          field.doublesSpread &&
+          format === 'doubles' &&
+          (isSpreadMove(move) || isExpandingForceSpread),
         helpingHand: attacker.helpingHand,
         attackerBurned: attacker.burned,
+        defenderBurned: defender.burned,
         defenderScreen,
         isCrit: attacker.isCrit,
       },
@@ -311,7 +340,13 @@ export function evaluateSideMoves(
     return {
       slotIndex,
       move,
-      effectiveType: resolveEffectiveMoveType(move, atkAbilityId).type,
+      effectiveType: resolveEffectiveMoveType(
+        move,
+        atkAbilityId,
+        field.weather,
+        field.terrain,
+        attackerGrounded
+      ).type,
       damage,
       koText,
       sentence,
