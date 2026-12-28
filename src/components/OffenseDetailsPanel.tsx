@@ -644,7 +644,12 @@ export function OffenseDetailsPanel({
             ))}
           </div>
 
-          {format === 'doubles' && selectedMove && isSpreadMove(selectedMove) ? (
+          {format === 'doubles' &&
+          selectedMove &&
+          (isSpreadMove(selectedMove) ||
+            (selectedMove.id === 'expandingforce' &&
+              attackerGrounded &&
+              terrain === 'psychic')) ? (
             <button
               type="button"
               onClick={() => setIsSpread((v) => !v)}

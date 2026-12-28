@@ -1767,7 +1767,13 @@ export function analyzeDefense({
               weather,
               terrain,
               attackerStage,
-              isSpread: doublesSpread && format === 'doubles' && isSpreadMove(cm.move),
+              isSpread:
+                doublesSpread &&
+                format === 'doubles' &&
+                (isSpreadMove(cm.move) ||
+                  (cm.move.id === 'expandingforce' &&
+                    isGrounded(a.dex.types, atkAbilityId) &&
+                    terrain === 'psychic')),
               helpingHand: false,
               attackerBurned,
               defenderScreen,
@@ -1789,7 +1795,13 @@ export function analyzeDefense({
           weather,
           terrain,
           attackerStage,
-          isSpread: doublesSpread && format === 'doubles' && isSpreadMove(bestMove.move),
+          isSpread:
+            doublesSpread &&
+            format === 'doubles' &&
+            (isSpreadMove(bestMove.move) ||
+              (bestMove.move.id === 'expandingforce' &&
+                isGrounded(a.dex.types, atkAbilityId) &&
+                terrain === 'psychic')),
           helpingHand: false,
           attackerBurned,
           defenderScreen,
