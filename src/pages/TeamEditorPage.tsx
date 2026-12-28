@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   ArrowLeftRight,
   BarChart3,
+  Calculator,
   Check,
   LayoutGrid,
   Loader2,
@@ -10,6 +11,7 @@ import {
   Plus,
   Users,
 } from 'lucide-react';
+import { Calc1v1Panel } from '../components/Calc1v1Panel';
 import { ImportExportModal } from '../components/ImportExportModal';
 import { MemberEditorModal } from '../components/MemberEditorModal';
 import { PokemonPickerModal } from '../components/PokemonPickerModal';
@@ -58,7 +60,7 @@ export function TeamEditorPage({
   const [isPickerOpen, setIsPickerOpen] = useState(false);
   const [isImportExportOpen, setIsImportExportOpen] = useState(false);
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
-  const [activeView, setActiveView] = useState<'roster' | 'suggestions' | 'analysis'>('roster');
+  const [activeView, setActiveView] = useState<'roster' | 'suggestions' | 'analysis' | 'calc'>('roster');
   const [isRenaming, setIsRenaming] = useState(false);
   const [draftName, setDraftName] = useState(team.name);
 
@@ -245,6 +247,18 @@ export function TeamEditorPage({
               <span className="h-2 w-2 rounded-full bg-amber-400" title="Debilidad crítica detectada" />
             ) : null}
           </button>
+          <button
+            type="button"
+            onClick={() => setActiveView('calc')}
+            className={`inline-flex items-center gap-2 border-b-2 px-4 pb-3 text-sm font-medium transition-colors ${
+              activeView === 'calc'
+                ? 'border-rose-400 text-white'
+                : 'border-transparent text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Calculator className="h-4 w-4" />
+            <span>Calculadora 1v1</span>
+          </button>
         </div>
       ) : null}
 
@@ -293,6 +307,16 @@ export function TeamEditorPage({
           reference={reference}
           formatData={formatData}
           onEditMember={(idx) => setEditingIndex(idx)}
+        />
+      ) : activeView === 'calc' ? (
+        <Calc1v1Panel
+          format={team.format}
+          reference={reference}
+          formatData={formatData}
+          team={team}
+          onApplyToTeamSlot={(slotIdx, updater) =>
+            onUpdateMember(team.id, slotIdx, updater)
+          }
         />
       ) : (
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">

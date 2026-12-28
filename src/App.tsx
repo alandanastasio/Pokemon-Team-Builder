@@ -3,6 +3,7 @@ import { AlertCircle, CheckCircle2, X } from 'lucide-react';
 import { Header } from './components/Header';
 import { refreshChampionsData, useReferenceData } from './hooks/useChampionsData';
 import { useTeams } from './hooks/useTeams';
+import { Calc1v1Page } from './pages/Calc1v1Page';
 import { TeamEditorPage } from './pages/TeamEditorPage';
 import { TeamsPage } from './pages/TeamsPage';
 
@@ -26,6 +27,7 @@ export function App() {
     importTeamsBundle,
   } = useTeams();
   const [selectedTeamId, setSelectedTeamId] = useState<string | null>(null);
+  const [isStandaloneCalc, setIsStandaloneCalc] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
   const [notice, setNotice] = useState<RefreshNotice | null>(null);
 
@@ -72,7 +74,15 @@ export function App() {
     <div className="flex min-h-screen flex-col text-slate-100">
       <Header
         metadata={metadata}
-        onHome={() => setSelectedTeamId(null)}
+        onHome={() => {
+          setSelectedTeamId(null);
+          setIsStandaloneCalc(false);
+        }}
+        isCalcOpen={isStandaloneCalc}
+        onOpenCalc={() => {
+          setSelectedTeamId(null);
+          setIsStandaloneCalc(true);
+        }}
         onRefresh={handleRefresh}
         refreshing={refreshing}
       />
@@ -107,7 +117,15 @@ export function App() {
         </div>
       ) : null}
 
-      {selectedTeam ? (
+      {isStandaloneCalc ? (
+        <Calc1v1Page
+          teams={teams}
+          reference={reference}
+          refLoading={refLoading}
+          refError={refError}
+          onBack={() => setIsStandaloneCalc(false)}
+        />
+      ) : selectedTeam ? (
         <TeamEditorPage
           team={selectedTeam}
           reference={reference}
@@ -129,7 +147,10 @@ export function App() {
             if (selectedTeamId === id) setSelectedTeamId(null);
             deleteTeam(id);
           }}
-          onSelectTeam={setSelectedTeamId}
+          onSelectTeam={(id) => {
+            setIsStandaloneCalc(false);
+            setSelectedTeamId(id);
+          }}
           onImportTeam={importTeam}
           onImportBundle={importTeamsBundle}
         />

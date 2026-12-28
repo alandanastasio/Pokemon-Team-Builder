@@ -1,9 +1,11 @@
-import { RefreshCw } from 'lucide-react';
+import { Calculator, RefreshCw } from 'lucide-react';
 import type { ChampionsMetadata } from '../types/champions';
 
 interface HeaderProps {
   metadata: ChampionsMetadata | null;
   onHome?: () => void;
+  onOpenCalc?: () => void;
+  isCalcOpen?: boolean;
   onRefresh?: () => void;
   refreshing?: boolean;
 }
@@ -23,7 +25,14 @@ function PokeballMark() {
   );
 }
 
-export function Header({ metadata, onHome, onRefresh, refreshing = false }: HeaderProps) {
+export function Header({
+  metadata,
+  onHome,
+  onOpenCalc,
+  isCalcOpen = false,
+  onRefresh,
+  refreshing = false,
+}: HeaderProps) {
   const speciesCount = metadata?.counts.doublesSpecies ?? metadata?.counts.singlesSpecies;
   const capturedDate = metadata?.source.capturedOn;
 
@@ -64,6 +73,22 @@ export function Header({ metadata, onHome, onRefresh, refreshing = false }: Head
                 {capturedDate ? ` · ${capturedDate}` : ''}
               </span>
             </div>
+          ) : null}
+
+          {onOpenCalc ? (
+            <button
+              type="button"
+              onClick={onOpenCalc}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                isCalcOpen
+                  ? 'border-rose-400/50 bg-rose-500/20 text-rose-100'
+                  : 'border-white/[0.1] bg-white/[0.04] text-slate-200 hover:border-rose-400/40 hover:bg-rose-500/15 hover:text-white'
+              }`}
+            >
+              <Calculator className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Calculadora 1v1</span>
+              <span className="sm:hidden">1v1</span>
+            </button>
           ) : null}
 
           {onRefresh ? (

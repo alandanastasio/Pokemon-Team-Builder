@@ -17,7 +17,7 @@ import {
 
 export type WeatherType = 'none' | 'sun' | 'rain' | 'snow' | 'sand';
 export type TerrainType = 'none' | 'grassy' | 'electric' | 'psychic';
-export type StatStage = -2 | -1 | 0 | 1 | 2;
+export type StatStage = -6 | -5 | -4 | -3 | -2 | -1 | 0 | 1 | 2 | 3 | 4 | 5 | 6;
 export type DefenderBulkMode = 'meta' | 'uninvested' | 'maxBulk';
 
 export interface DamageConditions {
@@ -25,10 +25,12 @@ export interface DamageConditions {
   weather: WeatherType;
   terrain: TerrainType;
   attackerStage: StatStage;
+  defenderStage?: StatStage;
   isSpread: boolean;
   helpingHand: boolean;
   attackerBurned: boolean;
   defenderScreen: boolean;
+  isCrit?: boolean;
 }
 
 export interface DamageResult {
@@ -154,7 +156,179 @@ const ATE_ABILITIES: Record<string, string> = {
   aerilate: 'Flying',
   refrigerate: 'Ice',
   galvanize: 'Electric',
+  dragonize: 'Dragon',
 };
+
+const SOUND_MOVES = new Set([
+  'alluringvoice',
+  'boomburst',
+  'bugbuzz',
+  'chatter',
+  'clangingscales',
+  'disarmingvoice',
+  'echoedvoice',
+  'eeriespell',
+  'hypervoice',
+  'overdrive',
+  'psychicnoise',
+  'relicsong',
+  'round',
+  'snarl',
+  'snore',
+  'sparklingaria',
+  'torchsong',
+  'uproar',
+]);
+
+const PUNCH_MOVES = new Set([
+  'bulletpunch',
+  'cometpunch',
+  'dizzypunch',
+  'doubleironbash',
+  'drainpunch',
+  'dynamicpunch',
+  'firepunch',
+  'focuspunch',
+  'hammerarm',
+  'headlongrush',
+  'icehammer',
+  'icepunch',
+  'jetpunch',
+  'machpunch',
+  'megapunch',
+  'meteormash',
+  'plasmafists',
+  'poweruppunch',
+  'ragefist',
+  'shadowpunch',
+  'skyuppercut',
+  'surgingstrikes',
+  'thunderpunch',
+  'wickedblow',
+]);
+
+const BITE_MOVES = new Set([
+  'bite',
+  'crunch',
+  'firefang',
+  'fishiousrend',
+  'hyperfang',
+  'icefang',
+  'jawlock',
+  'poisonfang',
+  'psychicfangs',
+  'thunderfang',
+]);
+
+const SLICING_MOVES = new Set([
+  'aerialace',
+  'aircutter',
+  'airslash',
+  'aquacutter',
+  'behemothblade',
+  'bitterblade',
+  'ceaselessedge',
+  'crosspoison',
+  'cut',
+  'furycutter',
+  'kowtowcleave',
+  'leafblade',
+  'mightycleave',
+  'nightslash',
+  'populationbomb',
+  'psyblade',
+  'psychocut',
+  'razorleaf',
+  'razorshell',
+  'sacredsword',
+  'secretsword',
+  'slash',
+  'solarblade',
+  'stoneaxe',
+  'tachyoncutter',
+  'xscissor',
+]);
+
+const PULSE_MOVES = new Set([
+  'aurasphere',
+  'darkpulse',
+  'dragonpulse',
+  'originpulse',
+  'terrainpulse',
+  'waterpulse',
+]);
+
+const RECOIL_MOVES = new Set([
+  'axekick',
+  'bravebird',
+  'doubleedge',
+  'flareblitz',
+  'headcharge',
+  'headsmash',
+  'highjumpkick',
+  'jumpkick',
+  'lightofruin',
+  'submission',
+  'supercellslam',
+  'takedown',
+  'volttackle',
+  'wavecrash',
+  'wildcharge',
+  'woodhammer',
+]);
+
+const BULLET_MOVES = new Set([
+  'acidspray',
+  'aurasphere',
+  'barrage',
+  'beakblast',
+  'bulletseed',
+  'eggbomb',
+  'electroball',
+  'energyball',
+  'focusblast',
+  'gyroball',
+  'iceball',
+  'magnetbomb',
+  'mistball',
+  'mudbomb',
+  'octazooka',
+  'pollenpuff',
+  'pyroball',
+  'rockblast',
+  'rockwrecker',
+  'searingshot',
+  'seedbomb',
+  'shadowball',
+  'sludgebomb',
+  'syrupbomb',
+  'weatherball',
+  'zapcannon',
+]);
+
+const SHEER_FORCE_SECONDARY_RE =
+  /(\d+%\s+chance\s+to\b|lowers the target's|raises the user's)/i;
+
+export function resolveEffectiveMoveType(
+  move: MoveEntry,
+  attackerAbilityId: string | null
+): { type: string; ateBoost: boolean } {
+  if (
+    move.type === 'Normal' &&
+    attackerAbilityId &&
+    attackerAbilityId in ATE_ABILITIES
+  ) {
+    return { type: ATE_ABILITIES[attackerAbilityId], ateBoost: true };
+  }
+  if (attackerAbilityId === 'liquidvoice' && SOUND_MOVES.has(move.id)) {
+    return { type: 'Water', ateBoost: false };
+  }
+  return { type: move.type, ateBoost: false };
+}
+
+function hasSheerForceSecondary(move: MoveEntry): boolean {
+  return SHEER_FORCE_SECONDARY_RE.test(move.shortDesc || '');
+}
 
 const PSYSHOCK_MOVES = new Set(['psyshock', 'psystrike', 'secretsword']);
 
@@ -184,12 +358,15 @@ export function getTypeEffectiveness(
   moveType: string,
   defenderTypes: string[],
   defenderAbilityId: string | null,
-  typeChart: TypeChartData
+  typeChart: TypeChartData,
+  attackerAbilityId?: string | null
 ): number {
   if (defenderAbilityId) {
     if (
       moveType === 'Ground' &&
-      (defenderAbilityId === 'levitate' || defenderAbilityId === 'eartheater')
+      (defenderAbilityId === 'levitate' ||
+        defenderAbilityId === 'eartheater' ||
+        defenderAbilityId === 'eelevate')
     ) {
       return 0;
     }
@@ -221,6 +398,13 @@ export function getTypeEffectiveness(
   if (!row) return 1;
   let mult = 1;
   for (const defType of defenderTypes) {
+    if (
+      defType === 'Ghost' &&
+      attackerAbilityId === 'scrappy' &&
+      (moveType === 'Normal' || moveType === 'Fighting')
+    ) {
+      continue;
+    }
     mult *= row[defType] ?? 1;
   }
   return mult;
@@ -280,27 +464,35 @@ export function calculateDamage({
     return zero;
   }
 
-  // -ate abilities convert Normal-type moves
-  let moveType = move.type;
-  let ateBoost = false;
-  if (
-    move.type === 'Normal' &&
-    attackerAbilityId &&
-    attackerAbilityId in ATE_ABILITIES
-  ) {
-    moveType = ATE_ABILITIES[attackerAbilityId];
-    ateBoost = true;
+  // Type-changing abilities (-ate, Dragonize, Liquid Voice)
+  const { type: moveType, ateBoost } = resolveEffectiveMoveType(
+    move,
+    attackerAbilityId
+  );
+
+  // Move-flag immunities
+  if (defenderAbilityId === 'soundproof' && SOUND_MOVES.has(move.id)) {
+    return zero;
+  }
+  if (defenderAbilityId === 'bulletproof' && BULLET_MOVES.has(move.id)) {
+    return zero;
   }
 
   const effectiveness = getTypeEffectiveness(
     moveType,
     defenderTypes,
     defenderAbilityId,
-    typeChart
+    typeChart,
+    attackerAbilityId
   );
   if (effectiveness === 0) {
     return zero;
   }
+
+  const effectiveCrit =
+    Boolean(conditions.isCrit) &&
+    defenderAbilityId !== 'battlearmor' &&
+    defenderAbilityId !== 'shellarmor';
 
   const isPhysical = move.category === 'Physical';
   const usesDefAsDefense = isPhysical || PSYSHOCK_MOVES.has(move.id);
@@ -312,7 +504,11 @@ export function calculateDamage({
       : isPhysical
       ? attackerStats.atk
       : attackerStats.spa;
-  atkStat = applyStage(atkStat, conditions.attackerStage);
+  const effAtkStage: StatStage =
+    effectiveCrit && conditions.attackerStage < 0
+      ? 0
+      : conditions.attackerStage;
+  atkStat = applyStage(atkStat, effAtkStage);
 
   if (isPhysical) {
     if (attackerItemId === 'choiceband') atkStat = Math.floor((atkStat * 3) / 2);
@@ -329,9 +525,32 @@ export function calculateDamage({
       atkStat = Math.floor((atkStat * 3) / 2);
     }
   }
+  if (attackerAbilityId === 'firemane' && moveType === 'Fire') {
+    atkStat = Math.floor((atkStat * 3) / 2);
+  }
+  if (attackerAbilityId === 'waterbubble' && moveType === 'Water') {
+    atkStat *= 2;
+  }
+  if (defenderAbilityId === 'purifyingsalt' && moveType === 'Ghost') {
+    atkStat = Math.floor(atkStat / 2);
+  }
 
   // Defense stat selection
   let defStat = usesDefAsDefense ? defenderStats.def : defenderStats.spd;
+  const rawDefStage: StatStage = conditions.defenderStage ?? 0;
+  const effDefStage: StatStage =
+    effectiveCrit && rawDefStage > 0 ? 0 : rawDefStage;
+  defStat = applyStage(defStat, effDefStage);
+  if (usesDefAsDefense && defenderAbilityId === 'furcoat') {
+    defStat *= 2;
+  }
+  if (
+    usesDefAsDefense &&
+    defenderAbilityId === 'grasspelt' &&
+    conditions.terrain === 'grassy'
+  ) {
+    defStat = Math.floor((defStat * 3) / 2);
+  }
   if (!usesDefAsDefense && defenderItemId === 'assaultvest') {
     defStat = Math.floor((defStat * 3) / 2);
   }
@@ -353,6 +572,27 @@ export function calculateDamage({
   if (attackerAbilityId === 'toughclaws' && isPhysical && !isSpreadMove(move)) {
     bp = pokeRound(bp * 1.3);
   }
+  if (attackerAbilityId === 'ironfist' && PUNCH_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.2);
+  }
+  if (attackerAbilityId === 'strongjaw' && BITE_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.5);
+  }
+  if (attackerAbilityId === 'megalauncher' && PULSE_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.5);
+  }
+  if (attackerAbilityId === 'sharpness' && SLICING_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.5);
+  }
+  if (attackerAbilityId === 'reckless' && RECOIL_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.2);
+  }
+  if (attackerAbilityId === 'punkrock' && SOUND_MOVES.has(move.id)) {
+    bp = pokeRound(bp * 1.3);
+  }
+  if (attackerAbilityId === 'sheerforce' && hasSheerForceSecondary(move)) {
+    bp = pokeRound(bp * 1.3);
+  }
   if (attackerAbilityId === 'transistor' && moveType === 'Electric') {
     bp = pokeRound(bp * 1.3);
   }
@@ -361,6 +601,12 @@ export function calculateDamage({
   }
   if (attackerAbilityId === 'steelyspirit' && moveType === 'Steel') {
     bp = pokeRound(bp * 1.5);
+  }
+  if (
+    (attackerAbilityId === 'fairyaura' || defenderAbilityId === 'fairyaura') &&
+    moveType === 'Fairy'
+  ) {
+    bp = pokeRound(bp * (5448 / 4096));
   }
   if (
     attackerAbilityId === 'sandforce' &&
@@ -374,6 +620,12 @@ export function calculateDamage({
     (moveType === 'Fire' || moveType === 'Ice')
   ) {
     bp = pokeRound(bp * 0.5);
+  }
+  if (defenderAbilityId === 'waterbubble' && moveType === 'Fire') {
+    bp = pokeRound(bp * 0.5);
+  }
+  if (defenderAbilityId === 'dryskin' && moveType === 'Fire') {
+    bp = pokeRound(bp * 1.25);
   }
   if (attackerItemId === 'muscleband' && isPhysical) bp = pokeRound(bp * 1.1);
   if (attackerItemId === 'wiseglasses' && !isPhysical) bp = pokeRound(bp * 1.1);
@@ -432,10 +684,31 @@ export function calculateDamage({
   const rolls: number[] = [];
   for (let r = 85; r <= 100; r++) {
     let dmg = Math.floor((baseDmg * r) / 100);
+    if (effectiveCrit) dmg = pokeRound(dmg * 1.5);
     if (isStab) dmg = pokeRound(dmg * stabMult);
     dmg = Math.floor(dmg * effectiveness);
     if (isBurnedHalved) dmg = pokeRound(dmg * 0.5);
-    if (conditions.defenderScreen) dmg = pokeRound(dmg * screenMult);
+    if (conditions.defenderScreen && !effectiveCrit) dmg = pokeRound(dmg * screenMult);
+    if (effectiveCrit && attackerAbilityId === 'sniper') {
+      dmg = pokeRound(dmg * 1.5);
+    }
+    if (attackerAbilityId === 'tintedlens' && effectiveness < 1) {
+      dmg *= 2;
+    }
+    if (defenderAbilityId === 'punkrock' && SOUND_MOVES.has(move.id)) {
+      dmg = pokeRound(dmg * 0.5);
+    }
+    if (
+      (defenderAbilityId === 'filter' ||
+        defenderAbilityId === 'solidrock' ||
+        defenderAbilityId === 'prismarmor') &&
+      effectiveness > 1
+    ) {
+      dmg = pokeRound(dmg * 0.75);
+    }
+    if (defenderAbilityId === 'multiscale') {
+      dmg = pokeRound(dmg * 0.5);
+    }
     if (attackerItemId === 'lifeorb') dmg = pokeRound(dmg * 1.3);
     if (attackerItemId === 'expertbelt' && effectiveness > 1) {
       dmg = pokeRound(dmg * 1.2);
